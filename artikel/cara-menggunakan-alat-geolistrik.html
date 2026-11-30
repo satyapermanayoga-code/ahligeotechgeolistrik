@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Menggunakan Alat Geolistrik di Lapangan (Sounding 1D)</title>
+<meta name="description" content="Langkah memakai alat geolistrik untuk sounding 1D Schlumberger: perlengkapan, tabel bentangan, pemasangan elektroda, kompensasi, rumus faktor geometri, dan solusi masalah.">
+<link rel="canonical" href="https://ahligeotechgeolistrik.co.id/artikel/cara-menggunakan-alat-geolistrik.html">
+<meta property="og:title" content="Cara Menggunakan Alat Geolistrik di Lapangan (Sounding 1D)">
+<meta property="og:description" content="Panduan praktis pengukuran geolistrik 1D Schlumberger dari persiapan, pemasangan elektroda, pembacaan arus dan tegangan, hingga pengolahan data di HP.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ahligeotechgeolistrik.co.id/artikel/cara-menggunakan-alat-geolistrik.html">
+<meta property="og:image" content="https://ahligeotechgeolistrik.co.id/assets/foto/geolistrik-pasang-elektroda.jpg">
+<meta property="og:locale" content="id_ID">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/halaman.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Cara Menggunakan Alat Geolistrik di Lapangan (Sounding 1D)","description":"Langkah memakai alat geolistrik untuk sounding 1D Schlumberger: perlengkapan, tabel bentangan, pemasangan elektroda, kompensasi potensial diri, rumus faktor geometri, dan solusi masalah di lapangan.","image":"https://ahligeotechgeolistrik.co.id/assets/foto/geolistrik-pasang-elektroda.jpg","inLanguage":"id-ID","datePublished":"2026-11-30","dateModified":"2026-11-30","mainEntityOfPage":"https://ahligeotechgeolistrik.co.id/artikel/cara-menggunakan-alat-geolistrik.html","author":{"@type":"Organization","name":"Ahli Geotech Geolistrik Nusantara","url":"https://ahligeotechgeolistrik.co.id/"},"publisher":{"@type":"Organization","name":"Ahli Geotech Geolistrik Nusantara","url":"https://ahligeotechgeolistrik.co.id/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://ahligeotechgeolistrik.co.id/"},{"@type":"ListItem","position":2,"name":"Artikel","item":"https://ahligeotechgeolistrik.co.id/#artikel"},{"@type":"ListItem","position":3,"name":"Cara Menggunakan Alat Geolistrik","item":"https://ahligeotechgeolistrik.co.id/artikel/cara-menggunakan-alat-geolistrik.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Berapa orang yang dibutuhkan untuk mengukur geolistrik 1D?","acceptedAnswer":{"@type":"Answer","text":"Pengukuran sounding 1D paling nyaman dikerjakan tiga sampai empat orang: satu operator di alat, dua orang memindahkan elektroda arus ke kedua arah, dan bila perlu satu orang mencatat data. Dengan tim lebih kecil pengukuran tetap bisa, tetapi waktunya lebih lama."}},
+{"@type":"Question","name":"Apakah alat geolistrik aman dipakai?","acceptedAnswer":{"@type":"Answer","text":"Aman bila prosedur dipatuhi. Pemancar dapat mengeluarkan tegangan tinggi, jadi elektroda dan sambungan kabel arus tidak boleh disentuh saat injeksi, setiap pemindahan elektroda harus dikomunikasikan dengan operator, dan pengukuran dihentikan saat hujan petir."}},
+{"@type":"Question","name":"Mengapa kurva berubah melompat ketika jarak MN diganti?","acceptedAnswer":{"@type":"Answer","text":"Lompatan kecil saat jarak MN diperbesar adalah hal yang wajar karena pengaruh ketidakseragaman tanah di dekat elektroda potensial. Karena itu dibuat titik tumpang (overlap), yaitu satu atau dua jarak AB/2 diukur dengan MN lama dan MN baru, lalu segmen kurva disambungkan saat pengolahan."}},
+{"@type":"Question","name":"Bisakah data geolistrik diolah di HP?","acceptedAnswer":{"@type":"Answer","text":"Bisa. Aplikasi Android Geotech Resistivity menerima input data VES Schlumberger dan Wenner, menjalankan inversi otomatis maupun manual, dan membuat laporan PDF, serta bekerja tanpa internet."}}]}
+</script>
+</head>
+<body>
+<nav aria-label="Menu utama"><div class="wrap">
+  <a class="logo" href="/"><svg viewBox="0 0 28 28" aria-hidden="true"><rect y="4" width="28" height="6" fill="#c98a2e"/><rect y="12" width="28" height="6" fill="#1d5fd1"/><rect y="20" width="28" height="6" fill="#8a5a2b"/><rect x="12" y="0" width="4" height="26" fill="currentColor"/></svg>Ahli Geotech Geolistrik Nusantara</a>
+  <span class="links">
+    <a class="l" href="/#layanan">Layanan</a>
+    <a class="l" href="/jual-alat-geolistrik.html">Jual Alat</a>
+    <a class="l" href="/#wilayah">Wilayah</a>
+    <a class="l" href="/#artikel">Artikel</a>
+    <a class="l" href="/#faq">FAQ</a>
+  </span>
+  <a class="btn wa" href="https://wa.me/6285335245295">WhatsApp</a>
+</div></nav>
+
+<header class="band head"><div class="wrap body">
+  <div class="crumb"><a href="/">Beranda</a> / <a href="/#artikel">Artikel</a></div>
+  <h1>Cara Menggunakan Alat Geolistrik di Lapangan: Panduan Sounding 1D</h1>
+  <p>Alat geolistrik yang bagus belum menjamin data yang bagus. Kualitas hasil sangat ditentukan oleh cara memasang elektroda, memilih jarak bentangan, dan membaca alat. Panduan ini merangkum urutan kerja pengukuran sounding 1D konfigurasi Schlumberger yang paling banyak dipakai untuk air tanah.</p>
+  <p class="meta">Diterbitkan 30 November 2026 · Kurang lebih 8 menit baca</p>
+</div></header>
+
+<main class="band"><article class="body">
+
+<p>Pengukuran geolistrik resistivitas pada dasarnya sederhana: arus listrik dialirkan ke tanah melalui dua elektroda arus (A dan B), lalu beda potensial dibaca di dua elektroda potensial (M dan N). Dari angka arus, tegangan, dan jarak antarelektroda dihitung <strong>tahanan jenis semu</strong>. Yang membuat pekerjaan ini menantang adalah disiplin di lapangan. Satu elektroda yang kontaknya buruk atau satu jarak yang salah ukur bisa membuat kurva melenceng dan menyesatkan penafsiran.</p>
+<p>Langkah di bawah ini berlaku umum untuk resistivity meter jenis pemancar dan penerima terpisah, termasuk alat geolistrik Geotech model GT 12.0.01 dan GT 13.0.01. Bila Anda belum memiliki alat, spesifikasi dan paketnya bisa dilihat di halaman <a href="/jual-alat-geolistrik.html">jual alat geolistrik Geotech</a>.</p>
+
+<h2>1. Siapkan perlengkapan sebelum berangkat</h2>
+<p>Banyak waktu lapangan terbuang karena barang kecil tertinggal. Buat daftar periksa dan cek ulang malam sebelumnya:</p>
+<ul>
+  <li><strong>Resistivity meter</strong> beserta kabel penghubung ke aki.</li>
+  <li><strong>Sumber daya pemancar:</strong> untuk alat Geotech, aki 12 V dengan kapasitas minimal 6 Ah. Pastikan aki terisi penuh.</li>
+  <li><strong>Baterai digital meter:</strong> baterai kering 9 V untuk bagian pemancar dan 2 baterai AA untuk bagian penerima, plus cadangannya.</li>
+  <li><strong>Gulungan kabel:</strong> dua gulung kabel arus yang panjangnya cukup untuk AB/2 terjauh, dan dua gulung kabel potensial yang lebih pendek.</li>
+  <li><strong>Elektroda</strong> arus dan potensial, palu, serta jepit buaya atau penyambung kabel.</li>
+  <li><strong>Meteran panjang</strong> atau penanda jarak, kompas, dan GPS (atau HP) untuk mencatat koordinat titik pusat.</li>
+  <li><strong>Air garam</strong> dalam jeriken untuk memperbaiki kontak elektroda di tanah kering.</li>
+  <li><strong>Lembar data atau HP Android</strong> berisi aplikasi pengolah, serta alat komunikasi (HT) bila bentangan panjang.</li>
+</ul>
+<p>Pada pembelian alat, jumlah dan jenis aksesoris lapangan menyesuaikan paket (1D atau 2D &amp; 3D) dan dirinci di penawaran.</p>
+
+<h2>2. Pilih lokasi dan arah bentangan</h2>
+<p>Titik pusat sounding sebaiknya berada tepat di lokasi yang ingin diketahui susunan lapisannya, misalnya calon titik sumur bor. Arah bentangan dipilih di jalur yang lurus, relatif datar, dan cukup panjang ke dua arah. Hindari bentangan yang sejajar dan dekat dengan kabel listrik bawah tanah, pipa logam, rel, atau pagar besi, karena benda konduktif ini dapat membelokkan arus. Di lereng, arahkan bentangan mengikuti kontur bila memungkinkan.</p>
+<p>Catat koordinat titik pusat, arah bentangan (misalnya utara–selatan), elevasi, kondisi permukaan, serta sumur atau singkapan batuan di sekitar. Catatan ini sangat membantu saat menafsirkan data.</p>
+
+<h2>3. Susun tabel jarak AB/2 dan MN/2</h2>
+<p>Pada konfigurasi Schlumberger, elektroda potensial M dan N dipasang berdekatan di tengah, sedangkan elektroda arus A dan B dipindah makin menjauh. Jarak AB/2 dibuat bertambah kira-kira merata dalam skala logaritma, sehingga titik-titik di kurva log–log tersebar rapi. Contoh urutan yang lazim: 1,5 – 2 – 3 – 4 – 6 – 8 – 10 – 15 – 20 – 25 – 30 – 40 – 50 – 60 – 80 – 100 – 125 – 150 – 200 – 250 meter, dan seterusnya sesuai target.</p>
+<p>Jarak MN/2 dibuat kecil dibanding AB/2. Patokan yang umum dipakai adalah panjang MN tidak lebih dari seperlima panjang AB. Ketika AB/2 sudah jauh dan beda potensial terbaca terlalu kecil, MN diperbesar. Pada saat pergantian ini, ukur satu atau dua jarak AB/2 dengan MN lama dan MN baru sekaligus (titik tumpang) agar segmen kurva bisa disambung saat pengolahan.</p>
+<p>Ingat bahwa kedalaman yang terbaca hanya sebagian dari panjang AB/2, jadi panjang bentangan harus direncanakan dari target kedalaman, bukan sebaliknya. Penjelasan lebih lengkap ada di artikel <a href="/artikel/geolistrik-untuk-mencari-air-tanah.html">geolistrik untuk mencari air tanah</a>.</p>
+
+<figure class="foto"><img src="/assets/foto/geolistrik-pasang-elektroda.jpg" width="527" height="704" loading="lazy" alt="Teknisi menanam elektroda geolistrik ke tanah dengan palu"><figcaption>Pemasangan elektroda geolistrik di lapangan · Oktober 2026</figcaption></figure>
+
+<h2>4. Tanam elektroda dan pastikan kontaknya baik</h2>
+<p>Elektroda ditanam cukup dalam dan tegak sampai tidak goyang. Pada tanah permukaan yang kering, berpasir, atau berbatu, tahanan kontak menjadi besar sehingga arus yang masuk kecil. Cara mengatasinya: siram sekitar elektroda dengan air garam, gali sedikit sampai lapisan yang lebih lembap, atau pasang dua sampai tiga elektroda berdekatan yang disambung paralel. Elektroda potensial cukup ditanam dangkal, tetapi posisinya harus tepat pada jarak yang direncanakan.</p>
+<p>Ukur jarak dari titik pusat dengan meteran, bukan dengan langkah kaki. Kesalahan jarak pada AB/2 kecil langsung tercermin pada faktor geometri dan bisa membuat lekukan palsu pada kurva.</p>
+
+<h2>5. Sambungkan kabel dan alat</h2>
+<p>Kabel dari elektroda A dan B dihubungkan ke terminal arus pada bagian pemancar, sedangkan kabel M dan N ke terminal potensial pada bagian penerima. Sambungkan aki terakhir, setelah semua kabel terpasang dan semua orang menjauh dari elektroda arus. Periksa sambungan kabel yang terkelupas atau basah, karena kebocoran arus melalui kabel juga mengacaukan data.</p>
+<div class="box"><p><strong>Keselamatan.</strong> Pemancar alat geolistrik Geotech dapat mengeluarkan tegangan hingga 500 V. Jangan menyentuh elektroda atau sambungan kabel arus saat injeksi, umumkan setiap kali arus akan dialirkan, dan hentikan pengukuran ketika hujan petir.</p></div>
+
+<h2>6. Kompensasi potensial diri, injeksi arus, dan baca data</h2>
+<p>Sebelum arus dialirkan, tanah sudah memiliki beda potensial alami di antara M dan N, yang disebut potensial diri (self potential). Nilai ini harus dinolkan lebih dulu agar tidak tercampur dengan tegangan hasil injeksi. Pada alat Geotech tersedia kompensator kasar (10 kali putar) dan kompensator halus (1 kali putar) untuk keperluan ini. Model GT 13.0.01 juga dilengkapi fasilitas REL yang membuat bacaan potensial menjadi nol, sehingga pembacaan beda potensial lebih mudah dan rapi.</p>
+<p>Setelah kompensasi, alirkan arus dan baca dua angka: arus (I, dalam mA) di pemancar dan beda potensial (ΔV, dalam mV) di penerima. Gunakan fasilitas Hold untuk mengunci angka yang stabil; GT 12.0.01 memiliki Hold arus, sedangkan GT 13.0.01 memiliki Hold arus dan tegangan. Bila angka terus bergerak, ulangi injeksi dan catat nilai yang konsisten. Untuk jarak AB/2 yang jauh, beda potensial makin kecil, sehingga ketelitian penerima (0,1 mV pada alat Geotech) dan arus yang cukup besar menjadi penting.</p>
+
+<h2>7. Hitung tahanan jenis semu</h2>
+<p>Tahanan jenis semu dihitung dengan rumus ρa = K × ΔV / I. Untuk konfigurasi Schlumberger, faktor geometri K = π × (L² − l²) / (2l), dengan L = AB/2 dan l = MN/2, semuanya dalam meter. Untuk konfigurasi Wenner dengan jarak antarelektroda a, rumusnya K = 2πa.</p>
+<div class="tbl"><table>
+  <thead><tr><th>Contoh</th><th>Nilai</th></tr></thead>
+  <tbody>
+    <tr><td>AB/2 (L) dan MN/2 (l)</td><td>10 m dan 1 m</td></tr>
+    <tr><td>K = π × (100 − 1) / 2</td><td>≈ 155,5 m</td></tr>
+    <tr><td>Arus I dan beda potensial ΔV</td><td>100 mA dan 25 mV</td></tr>
+    <tr><td>ρa = 155,5 × (25 / 100)</td><td>≈ 38,9 Ωm</td></tr>
+  </tbody>
+</table></div>
+<p>Biasakan memplot ρa terhadap AB/2 pada kertas log–log atau langsung di aplikasi selagi masih di lokasi. Kurva sounding yang wajar berubah secara halus. Titik yang melompat tajam sendirian hampir selalu tanda masalah pengukuran, dan jauh lebih murah diulang saat itu juga daripada kembali lagi ke lapangan.</p>
+
+<div class="waBox">
+  <p><strong>Butuh alat sekaligus pelatihan?</strong> Setiap pembelian alat geolistrik Geotech disertai panduan pemakaian, pelatihan dasar, dan pendampingan pengolahan data.</p>
+  <a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20tanya%20alat%20geolistrik%20Geotech%20dan%20pelatihannya">Tanya via WhatsApp</a>
+</div>
+
+<h2>8. Masalah umum di lapangan dan cara mengatasinya</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Gejala</th><th>Penyebab yang sering terjadi</th><th>Yang bisa dilakukan</th></tr></thead>
+  <tbody>
+    <tr><td>Arus sangat kecil atau tidak terbaca</td><td>Kontak elektroda arus buruk, kabel putus, aki lemah</td><td>Siram air garam, tambah elektroda paralel, cek kabel dan tegangan aki</td></tr>
+    <tr><td>Bacaan tegangan tidak stabil</td><td>Potensial diri belum dinolkan, gangguan listrik di sekitar, elektroda potensial goyang</td><td>Ulangi kompensasi, tanam ulang M dan N, ulangi pembacaan beberapa kali</td></tr>
+    <tr><td>Beda potensial terlalu kecil di AB/2 jauh</td><td>Sinyal melemah seiring jarak</td><td>Perbesar MN dengan titik tumpang, pastikan arus maksimal yang aman</td></tr>
+    <tr><td>Satu titik kurva melompat sendirian</td><td>Salah ukur jarak, salah catat, atau benda logam di dekat elektroda</td><td>Cek jarak dengan meteran, ukur ulang, geser elektroda sedikit menjauhi benda logam</td></tr>
+    <tr><td>Segmen kurva bergeser saat MN diganti</td><td>Ketidakseragaman tanah di dekat M dan N</td><td>Wajar; sambungkan segmen memakai data titik tumpang saat pengolahan</td></tr>
+  </tbody>
+</table></div>
+
+<h2>9. Olah data di HP dan susun laporan</h2>
+<p>Data lapangan berupa pasangan AB/2, MN/2, I, dan ΔV (atau langsung ρa) kemudian diinversi menjadi model lapisan: tebal dan tahanan jenis tiap lapisan di bawah titik pusat. Aplikasi Android Geotech Resistivity memudahkan tahap ini. Data VES Schlumberger atau Wenner bisa dimasukkan manual atau diimpor dari file, kurva langsung tampil, inversi bisa dijalankan otomatis lalu diperbaiki secara manual, dan hasilnya diekspor menjadi laporan PDF lengkap dengan koordinat GPS. Aplikasi bekerja tanpa internet, sehingga pemeriksaan kualitas data bisa dilakukan sebelum tim meninggalkan lokasi.</p>
+<p>Ingat bahwa model hasil inversi tetap perlu ditafsirkan dengan logika geologi. Angka tahanan jenis rendah bisa berarti lempung atau air payau, sehingga data sumur sekitar dan peta geologi tetap diperlukan.</p>
+
+<h2>Bagaimana dengan geolistrik 2D?</h2>
+<p>Untuk survei 2D (tomografi resistivitas), elektroda dipasang berjajar dengan jarak tetap sepanjang lintasan, lalu pembacaan dilakukan untuk banyak kombinasi elektroda. Prinsip kontak elektroda, kompensasi, dan keselamatan sama seperti sounding 1D, tetapi jumlah titik ukurnya jauh lebih banyak dan hasilnya berupa penampang. Pekerjaan seperti ini cocok untuk eksplorasi tambang dan geoteknik. Contoh penerapannya dapat dilihat di <a href="/portofolio.html">portofolio kami</a>, misalnya geolistrik 2D 60 lintasan di Morowali, Sulawesi Tengah, dan pengukuran geolistrik untuk kajian pentanahan (grounding) di Paciran, Lamongan.</p>
+
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Berapa orang yang dibutuhkan untuk mengukur geolistrik 1D?</summary><p>Pengukuran sounding 1D paling nyaman dikerjakan tiga sampai empat orang: satu operator di alat, dua orang memindahkan elektroda arus ke kedua arah, dan bila perlu satu orang mencatat data. Dengan tim lebih kecil pengukuran tetap bisa, tetapi waktunya lebih lama.</p></details>
+<details><summary>Apakah alat geolistrik aman dipakai?</summary><p>Aman bila prosedur dipatuhi. Pemancar dapat mengeluarkan tegangan tinggi, jadi elektroda dan sambungan kabel arus tidak boleh disentuh saat injeksi, setiap pemindahan elektroda harus dikomunikasikan dengan operator, dan pengukuran dihentikan saat hujan petir.</p></details>
+<details><summary>Mengapa kurva berubah melompat ketika jarak MN diganti?</summary><p>Lompatan kecil saat jarak MN diperbesar adalah hal yang wajar karena pengaruh ketidakseragaman tanah di dekat elektroda potensial. Karena itu dibuat titik tumpang (overlap), yaitu satu atau dua jarak AB/2 diukur dengan MN lama dan MN baru, lalu segmen kurva disambungkan saat pengolahan.</p></details>
+<details><summary>Bisakah data geolistrik diolah di HP?</summary><p>Bisa. Aplikasi Android Geotech Resistivity menerima input data VES Schlumberger dan Wenner, menjalankan inversi otomatis maupun manual, dan membuat laporan PDF, serta bekerja tanpa internet.</p></details>
+
+<h2>Kesimpulan</h2>
+<p>Kunci data geolistrik yang bisa dipercaya ada pada hal-hal dasar: perencanaan jarak bentangan sesuai target kedalaman, kontak elektroda yang baik, kompensasi potensial diri sebelum injeksi, pengukuran jarak yang teliti, dan pemeriksaan kurva selagi masih di lokasi. Dengan kebiasaan ini, alat geolistrik apa pun akan memberi hasil yang jauh lebih konsisten. Jika Anda sedang mencari alat untuk usaha sumur bor, tambang, atau kampus, lihat pilihan paket di halaman <a href="/jual-alat-geolistrik.html">jual alat geolistrik</a> kami, mulai Rp40 juta untuk paket 1D dan mulai Rp85 juta untuk paket 2D &amp; 3D.</p>
+
+<h2>Bacaan dan halaman terkait</h2>
+<ul class="rel">
+  <li><a href="/jual-alat-geolistrik.html">Jual alat geolistrik Geotech: spesifikasi, harga paket, dan brosur</a></li>
+  <li><a href="/artikel/geolistrik-untuk-mencari-air-tanah.html">Geolistrik untuk mencari air tanah: cara kerja dan tahapannya</a></li>
+  <li><a href="/portofolio.html">Portofolio proyek geolistrik, boring SPT, sondir, dan well logging</a></li>
+  <li><a href="/#layanan">Jasa geolistrik dan penyelidikan tanah di seluruh Indonesia</a></li>
+  <li><a href="/artikel/beda-sondir-dan-boring-spt.html">Beda sondir dan boring SPT: mana yang dibutuhkan proyek Anda?</a></li>
+</ul>
+
+</article></main>
+
+<section class="band cta"><div class="wrap">
+  <div><h2>Tertarik memiliki alat geolistrik sendiri?</h2><p>Sebutkan kebutuhan Anda (1D atau 2D &amp; 3D) dan lokasi pengiriman, kami balas dengan rincian paket dan harga.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20penawaran%20alat%20geolistrik%20Geotech">WhatsApp 0853-3524-5295</a><a class="btn ghost" href="/jual-alat-geolistrik.html">Lihat paket alat</a></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b>Ahli Geotech Geolistrik Nusantara</b>Jasa geolistrik, sondir, boring SPT, survei LiDAR, dan penjualan alat geolistrik untuk seluruh Indonesia.</div>
+  <div><b>Kontak</b>WhatsApp: <a href="https://wa.me/6285335245295">0853-3524-5295</a><br>Kantor Jakarta (dengan janji temu):<br>City Tower Lantai 12, Jl. M.H. Thamrin, Menteng, Jakarta Pusat<br>Jam kerja: Senin–Sabtu, 08.00–17.00</div>
+  <div><b>Layanan</b><a href="/#layanan">Jasa geolistrik</a><br><a href="/#layanan">Jasa sondir</a><br><a href="/#layanan">Jasa boring SPT</a><br><a href="/#layanan">Jasa LiDAR</a><br><a href="/jual-alat-geolistrik.html">Jual alat geolistrik</a></div>
+</div>
+</footer>
+</body>
+</html>
