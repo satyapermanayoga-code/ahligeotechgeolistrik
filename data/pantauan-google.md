@@ -126,3 +126,32 @@ Pengamatan: "harga alat geolistrik" dan "jasa georadar" baru dipantau hari ini. 
 | jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci. Baru terlihat: untuk "jual alat geolistrik" muncul indotrading (surveibumipresisi, "Surve 300RV") dan made-in-china.com; untuk "jasa survei LiDAR" muncul berita Terra Drone Indonesia (industry.co.id) dan pedoman laser scanner Bina Marga PU 2025. Untuk "jasa geolistrik" muncul profil Google Business "sumur bor bogor baru" — tanda Google Business Profile ikut tampil untuk kata kunci jasa lokal.
+
+## 2026-11-30 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap kini berisi 7 URL (artikel baru /artikel/cara-menggunakan-alat-geolistrik.html dari maintenance pagi sudah masuk, lastmod 2026-11-30). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google).
+- Judul (52–72 karakter): terisi dan unik di ketujuh halaman. Meta description terisi dan unik.
+- Link internal dan gambar: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Diperbaiki: meta description artikel "Cara Menggunakan Alat Geolistrik" dipangkas dari 171 ke 161 karakter (agar tidak terpotong di Google, seragam dengan halaman lain).
+- Cek live: gagal lagi (PROVENANCE_REQUIRED, izin alat pengambil halaman tidak terjawab karena tugas berjalan tanpa pengawasan). Cadangan: deploy GitHub Pages #25 (commit c53bb51, artikel baru, 30 Nov 09:50 WIB) sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara": belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-5 pemantauan).
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci. Baru terlihat: "jasa geolistrik" kini juga memunculkan artikel disway.id "Memahami Metode Geolistrik" (posisi ±4); untuk "jasa geolistrik jakarta" muncul jurnal IPB "Eksplorasi Air Tanah di Jakarta" dan indotrading (surveibumipresisi). Untuk "jasa boring SPT" muncul indotrading "jasa bore pile"/"jasa pengeboran" (direktori). Untuk "jasa georadar" muncul halaman Leica "Utility Detection and Mapping" berbahasa Indonesia. Hasil "jasa sondir jakarta" masih didominasi halaman tak relevan (clutch, OLX, towing) — persaingan halaman khusus sondir Jakarta masih rendah.
