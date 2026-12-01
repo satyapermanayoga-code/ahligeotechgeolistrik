@@ -155,3 +155,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci. Baru terl
 | jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci. Baru terlihat: "jasa geolistrik" kini juga memunculkan artikel disway.id "Memahami Metode Geolistrik" (posisi ±4); untuk "jasa geolistrik jakarta" muncul jurnal IPB "Eksplorasi Air Tanah di Jakarta" dan indotrading (surveibumipresisi). Untuk "jasa boring SPT" muncul indotrading "jasa bore pile"/"jasa pengeboran" (direktori). Untuk "jasa georadar" muncul halaman Leica "Utility Detection and Mapping" berbahasa Indonesia. Hasil "jasa sondir jakarta" masih didominasi halaman tak relevan (clutch, OLX, towing) — persaingan halaman khusus sondir Jakarta masih rendah.
+
+## 2026-12-01 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap kini berisi 8 URL (halaman baru /wilayah/bekasi.html sudah masuk, lastmod 2026-12-01). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google).
+- Judul (52–72 karakter) dan meta description (156–165 karakter): terisi dan unik di kedelapan halaman.
+- Link internal dan gambar: tidak ada yang rusak. Halaman Bekasi sudah ditautkan dari beranda dan halaman Jakarta. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: tidak dicoba langsung (pada run sebelumnya alat pengambil halaman selalu gagal karena tugas tanpa pengawasan). Cadangan: deploy GitHub Pages #29 (commit 5b0300f, halaman Bekasi, 1 Des 09:49 WIB) sukses; #28 dan #27 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara", judul halaman jual alat ("Jual Alat Geolistrik Geotech | Harga Mulai Rp40 Juta") dan judul halaman Bekasi: belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-6 pemantauan).
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-3 berturut-turut stabil). Baru terlihat: "jual alat geolistrik" kini memunculkan en.indotrading.com/jual-resistivity-meters (direktori penjual, posisi ±6). Pencarian judul halaman Bekasi memunculkan indotrading "geoteknikutamakonstruksi" (pesaing jasa geoteknik di direktori) dan jurnal potensi air tanah Cikarang — persaingan halaman jasa khusus Bekasi/Cikarang masih rendah. Untuk "jasa georadar" muncul indotrading "jual georadar" (Medan) dan testingindonesia.co.id (jasa NDT). Topik usulan untuk maintenance pagi (tanpa menambah halaman dari tugas ini): halaman jual alat masih bersaing dengan marketplace; direktori seperti indotrading berpeluang menjadi tempat daftar tambahan.
