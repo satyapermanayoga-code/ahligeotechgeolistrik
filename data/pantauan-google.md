@@ -184,3 +184,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci. Baru terl
 | jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-3 berturut-turut stabil). Baru terlihat: "jual alat geolistrik" kini memunculkan en.indotrading.com/jual-resistivity-meters (direktori penjual, posisi ±6). Pencarian judul halaman Bekasi memunculkan indotrading "geoteknikutamakonstruksi" (pesaing jasa geoteknik di direktori) dan jurnal potensi air tanah Cikarang — persaingan halaman jasa khusus Bekasi/Cikarang masih rendah. Untuk "jasa georadar" muncul indotrading "jual georadar" (Medan) dan testingindonesia.co.id (jasa NDT). Topik usulan untuk maintenance pagi (tanpa menambah halaman dari tugas ini): halaman jual alat masih bersaing dengan marketplace; direktori seperti indotrading berpeluang menjadi tempat daftar tambahan.
+
+## 2026-12-02 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap kini berisi 9 URL (artikel baru /artikel/biaya-jasa-geolistrik-per-titik.html dari maintenance pagi sudah masuk, lastmod 2026-12-02). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google).
+- Judul (52–72 karakter) dan meta description (156–165 karakter): terisi dan unik di kesembilan halaman. Canonical sesuai URL masing-masing.
+- Link internal dan gambar: tidak ada yang rusak. Artikel biaya sudah ditautkan dari beranda dan artikel "Geolistrik untuk Mencari Air Tanah". Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (PROVENANCE_REQUIRED, izin alat pengambil halaman tidak terjawab karena tugas berjalan tanpa pengawasan). Cadangan: deploy GitHub Pages #31 (commit f215364, artikel biaya, 2 Des 09:50 WIB) sukses; #30 dan #29 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan judul artikel baru ("Biaya Jasa Geolistrik per Titik: Kisaran Umum dan Faktor Penentunya"): belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-7 pemantauan). Disarankan pemilik mengecek Google Search Console (Pengindeksan Halaman / Inspeksi URL) secara manual, karena tugas ini tidak punya akses ke sana.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-4 berturut-turut stabil). "jual alat geolistrik": indotrading (jual-resistivity-meters) naik ke sekitar posisi 6, margasetiateknik (ADMT-300ZN) sekitar posisi 5. Pencarian judul artikel biaya hanya memunculkan jurnal kampus dan layanan alat geolistrik BRIN (elsa.brin.go.id) — belum ada pesaing komersial yang membahas biaya per titik, jadi peluang artikel ini bagus setelah terindeks. "harga alat geolistrik" kini juga memunculkan daftar tarif lab Geologi UGM (PDF). "jasa sondir jakarta" masih didominasi halaman tak relevan (clutch, OLX, towing, Google Business jasa angkut).
