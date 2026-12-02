@@ -16,7 +16,7 @@ p{margin:0 0 1em}
 nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:10px max(5vw,16px)}
 .logo{font:700 24px "Barlow Condensed",sans-serif;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
-.logo svg{width:28px;height:28px}
+.logo img{width:30px;height:30px}
 nav .links{display:contents}
 nav a.l{color:var(--ink);text-decoration:none;font-weight:500;padding:10px 0}
 nav a.l:hover{color:var(--blue)}
