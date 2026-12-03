@@ -213,3 +213,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-3
 | jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-4 berturut-turut stabil). "jual alat geolistrik": indotrading (jual-resistivity-meters) naik ke sekitar posisi 6, margasetiateknik (ADMT-300ZN) sekitar posisi 5. Pencarian judul artikel biaya hanya memunculkan jurnal kampus dan layanan alat geolistrik BRIN (elsa.brin.go.id) — belum ada pesaing komersial yang membahas biaya per titik, jadi peluang artikel ini bagus setelah terindeks. "harga alat geolistrik" kini juga memunculkan daftar tarif lab Geologi UGM (PDF). "jasa sondir jakarta" masih didominasi halaman tak relevan (clutch, OLX, towing, Google Business jasa angkut).
+
+## 2026-12-03 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap kini berisi 17 URL (tambahan sejak kemarin antara lain /wilayah/jakarta.html, /wilayah/bekasi.html, /wilayah/surabaya.html, /artikel/beda-sondir-dan-boring-spt.html, /artikel/penyelidikan-tanah-untuk-pbg.html, /artikel/syarat-izin-air-tanah-sipa-dan-geolistrik.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang, tidak ada URL ganda.
+- Judul dan meta description: terisi dan unik di ke-17 halaman. Canonical sesuai URL masing-masing.
+- Link internal dan gambar: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (PROVENANCE_REQUIRED, izin alat pengambil halaman tidak terjawab karena tugas berjalan tanpa pengawasan). Cadangan: deploy GitHub Pages #46 (commit 9ff098d, halaman Surabaya, 3 Des 09:50 WIB) sukses; #45, #44, #43 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara", judul halaman jual alat, judul artikel PBG, dan judul halaman Surabaya: belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-8 pemantauan). Disarankan pemilik mengecek Google Search Console (Pengindeksan Halaman / Inspeksi URL) dan mengirim ulang sitemap secara manual, karena tugas ini tidak punya akses ke sana.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-5 berturut-turut stabil). "jual alat geolistrik": indotrading kini muncul dua kali (jual-resistivity-meters sekitar posisi 6 dan toko "surveibumipresisi" alat SURVE 300RV sekitar posisi 14), plus made-in-china.com. Pencarian judul halaman jual alat memunculkan banyak toko Tokopedia (PQWT, padajaya-survey) dan monotaro.id — persaingan "jual" didominasi marketplace. "jasa geolistrik": disway.id ("Memahami Metode Geolistrik") naik ke sekitar posisi 4. "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) mulai muncul di sekitar posisi 7 dan 12. Pencarian judul halaman Surabaya memunculkan indotrading "surabaya/jasa-pengeboran" — direktori indotrading konsisten muncul di beberapa kata kunci, layak dipertimbangkan sebagai tempat daftar tambahan.
