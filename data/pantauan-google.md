@@ -272,3 +272,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di semua kata kunci (hari ke-5
 | jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di hampir semua kata kunci (hari ke-6 stabil; di "jasa survei LiDAR" hanya urutan ke-2 dan ke-3 bertukar). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18. Halaman toko indotrading SURVE 300RV kini juga muncul di "jasa geolistrik jakarta" (sekitar posisi 10). "jasa geolistrik": Google Business "sumur bor bogor baru" dan clip.africa.com (PT Geochem Survey International) muncul di belakang. "jasa sondir jakarta" masih didominasi hasil tak relevan, jadi persaingannya rendah. "jasa survei LiDAR": halorobotics.com dan Terra Drone Indonesia jadi pesaing komersial Indonesia yang terlihat. Pencarian Sidoarjo hanya memunculkan jurnal (termasuk kajian lumpur Lusi), belum ada pesaing jasa lokal.
+
+## 2026-12-05 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 20 URL (tambahan sejak kemarin: /wilayah/gresik.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang, tidak ada URL ganda.
+- Judul dan meta description: terisi dan unik di ke-20 halaman; panjang judul kini 52–76 karakter (judul /jasa-geolistrik.html sudah dipendekkan menjadi 61 karakter oleh audit Sabtu). Canonical sesuai URL masing-masing.
+- Link internal dan gambar (termasuk 10 foto portofolio baru): tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (PROVENANCE_REQUIRED, izin alat pengambil halaman tidak terjawab karena tugas berjalan tanpa pengawasan). Cadangan: deploy GitHub Pages #51 (commit e02201d, halaman Gresik + audit judul, 5 Des 09:51 WIB) sukses; #50 dan #49 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan pencarian jasa di Gresik: belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-10 pemantauan). Disarankan pemilik mengecek Google Search Console (Pengindeksan Halaman / Inspeksi URL) dan meminta pengindeksan untuk beranda dan /jual-alat-geolistrik.html secara manual, karena tugas ini tidak punya akses ke sana.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
+
+Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (hari ke-7 stabil). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18; sisanya jurnal kampus — hanya sekitar 5 toko komersial di 20 hasil, jadi peluang masuk halaman pertama terbuka begitu halaman terindeks. "harga alat geolistrik": PDF tarif sippn.menpan.go.id dan tarif lab Geologi UGM ikut muncul. "jasa georadar": indotrading "medan/jual-georadar" dan testingindonesia.co.id (jasa NDT) jadi satu-satunya hasil Indonesia yang komersial. "jasa survei LiDAR": UGM (ukdn.geo.ugm.ac.id, survei topografi UAV + LiDAR) mulai muncul di belakang halorobotics dan Terra Drone. Pencarian jasa di Gresik hanya memunculkan jurnal ITS dan detik.com — belum ada pesaing jasa lokal di Gresik.
