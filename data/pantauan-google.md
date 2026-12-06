@@ -301,3 +301,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di hampir semua kata kunci (ha
 | jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
 
 Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (hari ke-7 stabil). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18; sisanya jurnal kampus — hanya sekitar 5 toko komersial di 20 hasil, jadi peluang masuk halaman pertama terbuka begitu halaman terindeks. "harga alat geolistrik": PDF tarif sippn.menpan.go.id dan tarif lab Geologi UGM ikut muncul. "jasa georadar": indotrading "medan/jual-georadar" dan testingindonesia.co.id (jasa NDT) jadi satu-satunya hasil Indonesia yang komersial. "jasa survei LiDAR": UGM (ukdn.geo.ugm.ac.id, survei topografi UAV + LiDAR) mulai muncul di belakang halorobotics dan Terra Drone. Pencarian jasa di Gresik hanya memunculkan jurnal ITS dan detik.com — belum ada pesaing jasa lokal di Gresik.
+
+## 2026-12-06 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 21 URL (tambahan sejak kemarin: /wilayah/lamongan.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang.
+- Judul dan meta description: terisi dan unik di ke-21 halaman; panjang judul 52–65 karakter (beranda dan 3 halaman layanan sudah dipendekkan kemarin, commit 9c8f732).
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun (hanya disebut di catatan pantauan ini).
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED; curl dari container juga diblokir proxy). Cadangan: deploy GitHub Pages #54 (commit 394ffaf, halaman Lamongan + penguatan jasa geolistrik, 6 Des 09:50 WIB) sukses; #53 dan #52 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan judul halaman Lamongan: belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-11 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
+
+Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (hari ke-8 stabil). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18; kumparan (Supersting R8) juga muncul. "jasa geolistrik jakarta": kini muncul jurnal IPB "Eksplorasi Air Tanah di Jakarta" dan halaman jobstreet "geoservices" — masih belum ada penyedia jasa yang jelas di 10 besar. "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) tetap sekitar posisi 7 dan 12. "jasa georadar": hanya indotrading "medan/jual-georadar" dan testingindonesia.co.id yang komersial Indonesia. Pencarian judul halaman Lamongan hanya memunculkan jurnal (ITS, Untag Surabaya) dan detik.com — belum ada pesaing jasa lokal di Lamongan.
