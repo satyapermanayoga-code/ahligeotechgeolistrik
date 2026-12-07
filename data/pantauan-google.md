@@ -330,3 +330,32 @@ Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (ha
 | jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
 
 Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (hari ke-8 stabil). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18; kumparan (Supersting R8) juga muncul. "jasa geolistrik jakarta": kini muncul jurnal IPB "Eksplorasi Air Tanah di Jakarta" dan halaman jobstreet "geoservices" — masih belum ada penyedia jasa yang jelas di 10 besar. "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) tetap sekitar posisi 7 dan 12. "jasa georadar": hanya indotrading "medan/jual-georadar" dan testingindonesia.co.id yang komersial Indonesia. Pencarian judul halaman Lamongan hanya memunculkan jurnal (ITS, Untag Surabaya) dan detik.com — belum ada pesaing jasa lokal di Lamongan.
+
+## 2026-12-07 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 23 URL (tambahan sejak kemarin: /wilayah/kediri.html dan /artikel/geolistrik-sebelum-membuat-sumur-bor.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang.
+- Judul dan meta description: terisi dan unik di ke-23 halaman; panjang judul 52–65 karakter, description 142–160 karakter. Canonical sesuai URL masing-masing.
+- Link internal, gambar (termasuk 3 foto portofolio Minahasa baru), CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED). Cadangan: deploy GitHub Pages #57 (commit ee86f12, foto portofolio Minahasa, 7 Des 10:58 WIB) dan #56 (commit f4ff51a, halaman Kediri + artikel sumur bor) sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan judul halaman Kediri: belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-12 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
+
+Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (hari ke-9 stabil). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18 — sisanya jurnal kampus dan layanan BRIN. "harga alat geolistrik": tokopedia/alatgeo naik ke sekitar posisi 6; tidak ada halaman daftar harga yang jelas di 10 besar, jadi halaman dengan kisaran harga alat masih berpeluang. "jasa geolistrik": disway.id (tinjauan metode geolistrik) masuk sekitar posisi 4. "jasa sondir jakarta": selain disway.id, hasilnya tidak relevan (logistik, towing) — persaingan rendah. "jasa georadar": hanya indotrading "medan/jual-georadar" dan testingindonesia.co.id yang komersial Indonesia. Pencarian jasa geolistrik di Kediri hanya memunculkan artikel detik.com dan jurnal — belum ada pesaing jasa lokal di Kediri.
