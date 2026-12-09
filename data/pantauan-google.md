@@ -388,3 +388,32 @@ Pengamatan: susunan 3 teratas sama persis dengan kemarin di semua kata kunci (ha
 | jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), id.linkedin.com, au.linkedin.com (Geoconsol) |
 
 Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci (hari ke-10 stabil); hanya "jasa survei LiDAR" bergeser — layanan drone LiDAR BRIN naik ke posisi 1. "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18 — sisanya jurnal kampus, BRIN dan kumparan. "jasa geolistrik": profil Google Business "sumur bor bogor baru" muncul sekitar posisi 15 (juga di "jasa geolistrik jakarta"), tanda profil bisnis lokal ikut bersaing — profil Google Business untuk kantor Jakarta layak dipertimbangkan. "jasa sondir jakarta": selain disway.id, hasilnya tetap tidak relevan (logistik, towing) — persaingan rendah. Pencarian "jasa geolistrik Mojokerto" hanya memunculkan jurnal (Unisda: studi akuifer Kabupaten Mojokerto, Untag, ITS) dan detik.com — belum ada pesaing jasa lokal di Mojokerto.
+
+## 2026-12-09 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 26 URL (tambahan sejak kemarin: /wilayah/pasuruan.html dan /artikel/geolistrik-eksplorasi-tambang-pasir-andesit.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang atau ganda.
+- Judul dan meta description: terisi dan unik di ke-26 halaman; panjang judul 52–67 karakter (Pasuruan 67, sedikit di atas batas tampil ~60–65 sehingga ujungnya mungkin terpotong di Google), description 142–160 karakter. Canonical sesuai URL masing-masing.
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman mana pun.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED). Cadangan: deploy GitHub Pages #61 (commit 5cfac77, halaman Pasuruan + artikel tambang pasir/andesit, 9 Des 09:52 WIB) sukses; #60 dan #59 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Pasuruan eksplorasi pasir andesit": belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-14 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; "jasa survei LiDAR" kembali ke urutan 7 Des (LinkedIn di atas, BRIN posisi 3) — hasil kata kunci ini memang bolak-balik. "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18. "harga alat geolistrik": tarif lab UGM (PDF) dan layanan BRIN muncul — tetap belum ada halaman daftar harga alat dari penjual di 10 besar. "jasa geolistrik": profil Google Business "sumur bor bogor baru" sekitar posisi 13 (juga di "jasa geolistrik jakarta" sekitar posisi 19) — profil Google Business kantor Jakarta tetap layak dipertimbangkan. "jasa survei LiDAR": halorobotics.com (drone LiDAR) dan ukdn.geo.ugm.ac.id (topografi UAV + LiDAR) muncul sebagai penyedia Indonesia. Pencarian geolistrik Pasuruan hanya memunculkan jurnal (eksplorasi air tanah Pandaan, ITS, ITATS) — belum ada pesaing jasa lokal di Pasuruan.
