@@ -446,3 +446,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; "jasa 
 | jasa survei LiDAR | Tidak | id.linkedin.com, au.linkedin.com (Geoconsol), elsa.brin.go.id (drone LiDAR) |
 
 Pengamatan: susunan 3 teratas sama persis dengan kemarin di ke-8 kata kunci. "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18. "harga alat geolistrik": tetap didominasi PDF kampus/BRIN; belum ada halaman daftar harga dari penjual di 10 besar selain margasetiateknik. "jasa geolistrik": disway.id (artikel metode geolistrik) naik ke sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13 (dan sekitar posisi 19 di "jasa geolistrik jakarta"). "jasa georadar": indotrading (jual georadar, Medan) dan testingindonesia.co.id (jasa NDT) jadi satu-satunya hasil Indonesia di 20 besar — persaingan rendah. "jasa survei LiDAR": halorobotics.com, ukdn.geo.ugm.ac.id dan Terra Drone Indonesia (berita industry.co.id) muncul sebagai penyedia Indonesia. Pencarian "jasa geolistrik Malang" hanya memunculkan jurnal (UIN Malang, Polinema/Batu, ITN, Unisba Blitar) dan berita jatimtimes (Bina Marga Kab. Malang pakai geolistrik untuk perbaikan jalan) — belum ada pesaing jasa lokal di Malang.
+
+## 2026-12-11 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 29 URL (tambahan sejak kemarin: /wilayah/tuban.html dan /artikel/alat-geolistrik-untuk-usaha-jasa-sumur-bor.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang atau ganda.
+- Judul dan meta description: terisi dan unik di ke-29 halaman; canonical sesuai URL masing-masing. Judul 52–67 karakter (hanya Pasuruan 67, sama seperti sebelumnya, tidak diubah), description 142–160 karakter.
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED). Cadangan: deploy GitHub Pages #65 (commit cd122cb, halaman Tuban + artikel alat geolistrik untuk usaha sumur bor, 11 Des 09:53 WIB) sukses; #64 dan #63 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Tuban": belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-16 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, margasetiateknik.jejualan.com (ADMT-300ZN) |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | id.linkedin.com, elsa.brin.go.id (drone LiDAR), au.linkedin.com (Geoconsol) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; "jasa survei LiDAR" kembali bergeser (BRIN naik ke posisi 2, Geoconsol turun ke 3). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18. "harga alat geolistrik": tokopedia.com/alatgeo (RM02) masuk sekitar posisi 6, sisanya PDF kampus/BRIN dan tarif lab UGM. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13 (dan sekitar posisi 19 di "jasa geolistrik jakarta"); artikel pojoksatu.id ("banyak proyek kini awali dengan survei geolistrik") muncul baru di sekitar posisi 24. "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) sekitar posisi 7 dan 12 — satu-satunya hasil komersial Indonesia. "jasa georadar": indotrading (jual georadar, Medan) dan testingindonesia.co.id (jasa NDT) tetap satu-satunya hasil Indonesia di 15 besar. "jasa survei LiDAR": halorobotics.com, ukdn.geo.ugm.ac.id dan Terra Drone Indonesia muncul sebagai penyedia Indonesia. Pencarian "jasa geolistrik Tuban" hanya memunculkan jurnal/penelitian (ITS: pemetaan sungai bawah tanah Krawak Tuban; berita ITB tentang krisis air Tuban dengan metode geolistrik; UGM, Unpad) dan berita detik/kontan — belum ada pesaing jasa lokal di Tuban.
