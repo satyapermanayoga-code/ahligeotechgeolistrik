@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<!-- Google tag (Google Ads AW-18608299518) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18608299518"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18608299518');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href^="tel:"]');if(!a)return;
+gtag('event','conversion',{'send_to':'AW-18608299518/Goj4CNKQwMMdEP67kKlF','value':1.0,'currency':'IDR'});},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Konfigurasi Schlumberger, Wenner, Dipole-Dipole: Pilih Mana?</title>
+<meta name="description" content="Beda konfigurasi geolistrik Schlumberger, Wenner, Wenner-Schlumberger, dan dipole-dipole: rumus faktor geometri, kedalaman, kekuatan sinyal, dan kegunaannya.">
+<link rel="canonical" href="https://ahligeotechgeolistrik.co.id/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html">
+<meta property="og:title" content="Konfigurasi Schlumberger, Wenner, dan Dipole-Dipole: Pilih yang Mana?">
+<meta property="og:description" content="Panduan praktis memilih susunan elektroda geolistrik untuk sumur bor, eksplorasi tambang, rongga karst, dan pentanahan, lengkap dengan contoh hitungan.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ahligeotechgeolistrik.co.id/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html">
+<meta property="og:image" content="https://ahligeotechgeolistrik.co.id/assets/alat/geotech-gt12-gt13.jpg">
+<meta property="og:locale" content="id_ID">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/halaman.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Konfigurasi Schlumberger, Wenner, dan Dipole-Dipole: Pilih yang Mana?","description":"Beda konfigurasi elektroda geolistrik Schlumberger, Wenner, Wenner-Schlumberger, dan dipole-dipole: rumus faktor geometri, kedalaman penetrasi, kekuatan sinyal, kepekaan terhadap struktur, dan kegunaannya di lapangan.","image":"https://ahligeotechgeolistrik.co.id/assets/alat/geotech-gt12-gt13.jpg","inLanguage":"id-ID","datePublished":"2026-12-18","dateModified":"2026-12-18","mainEntityOfPage":"https://ahligeotechgeolistrik.co.id/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html","author":{"@type":"Organization","name":"Ahli Geotech Geolistrik Nusantara","url":"https://ahligeotechgeolistrik.co.id/"},"publisher":{"@type":"Organization","name":"Ahli Geotech Geolistrik Nusantara","url":"https://ahligeotechgeolistrik.co.id/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://ahligeotechgeolistrik.co.id/"},{"@type":"ListItem","position":2,"name":"Artikel","item":"https://ahligeotechgeolistrik.co.id/#artikel"},{"@type":"ListItem","position":3,"name":"Konfigurasi Schlumberger, Wenner, dan Dipole-Dipole","item":"https://ahligeotechgeolistrik.co.id/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Konfigurasi apa yang paling cocok untuk mencari air tanah?","acceptedAnswer":{"@type":"Answer","text":"Untuk menentukan kedalaman sumur di satu titik, sounding 1D konfigurasi Schlumberger paling banyak dipakai karena cepat dan cukup dalam dengan kabel yang tersedia. Bila lapisan pembawa air diduga tidak menerus, penampang 2D Wenner-Schlumberger membantu memilih posisi titik bor."}},
+{"@type":"Question","name":"Apakah hasil Schlumberger dan Wenner di titik yang sama bisa berbeda?","acceptedAnswer":{"@type":"Answer","text":"Nilai tahanan jenis semu bisa berbeda karena kedua susunan mengukur volume batuan yang tidak sama. Setelah diinversi, model lapisan yang dihasilkan seharusnya mirip bila bawah permukaannya benar-benar berlapis datar. Perbedaan besar justru menjadi tanda ada perubahan ke arah samping."}},
+{"@type":"Question","name":"Kenapa data dipole-dipole sering terlihat berisik?","acceptedAnswer":{"@type":"Answer","text":"Karena elektroda potensial makin jauh dari elektroda arus, beda potensial yang terbaca cepat mengecil pada faktor n yang besar. Bila arus kecil, tanah kering, atau ada gangguan listrik di sekitar lokasi, nilai yang terbaca mendekati batas ketelitian alat sehingga data menjadi tidak stabil."}},
+{"@type":"Question","name":"Konfigurasi apa yang didukung alat geolistrik Geotech?","acceptedAnswer":{"@type":"Answer","text":"Untuk sounding 1D, aplikasi Geotech Resistivity mendukung konfigurasi Schlumberger dan Wenner. Paket 2D & 3D dipakai untuk penampang resistivitas sepanjang lintasan (ERT 2D) dan model 3D. Detail konfigurasi untuk pekerjaan Anda bisa ditanyakan saat demonstrasi alat."}}]}
+</script>
+</head>
+<body>
+<nav aria-label="Menu utama"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/logo/logo-mark.svg" width="28" height="28" alt="">Ahli Geotech Geolistrik Nusantara</a>
+  <span class="links">
+    <a class="l" href="/#layanan">Layanan</a>
+    <a class="l" href="/jual-alat-geolistrik.html">Jual Alat</a>
+    <a class="l" href="/portofolio.html">Portofolio</a>
+    <a class="l" href="/#wilayah">Wilayah</a>
+    <a class="l" href="/#artikel">Artikel</a>
+    <a class="l" href="/#faq">FAQ</a>
+  </span>
+  <a class="btn wa" href="https://wa.me/6285335245295">WhatsApp</a>
+</div></nav>
+
+<header class="band head"><div class="wrap body">
+  <div class="crumb"><a href="/">Beranda</a> / <a href="/#artikel">Artikel</a></div>
+  <h1>Konfigurasi Schlumberger, Wenner, dan Dipole-Dipole: Pilih yang Mana?</h1>
+  <p>Alat geolistrik yang sama bisa menghasilkan data yang sangat berbeda, tergantung cara empat elektroda disusun. Artikel ini menjelaskan konfigurasi yang paling sering dipakai, kelebihan dan kelemahannya, serta cara memilih sesuai target pekerjaan.</p>
+  <p class="meta">Diterbitkan 18 Desember 2026 · Kurang lebih 7 menit baca</p>
+</div></header>
+
+<main class="band"><article class="body">
+
+<p>Hampir semua survei tahanan jenis memakai empat elektroda: dua elektroda arus (A dan B) untuk mengalirkan arus ke dalam tanah, dan dua elektroda potensial (M dan N) untuk mengukur beda tegangan yang timbul. Yang membedakan satu konfigurasi dengan yang lain adalah <strong>jarak dan urutan</strong> keempat elektroda itu. Pilihan ini menentukan seberapa dalam data bisa menjangkau, seberapa kuat sinyal yang terbaca, dan struktur seperti apa yang paling jelas terlihat.</p>
+
+<p>Bagi pemilik <a href="/jual-alat-geolistrik.html">alat geolistrik</a>, memahami konfigurasi sama pentingnya dengan memahami spesifikasi alat. Konfigurasi yang salah bisa membuat survei berjalan lama, datanya lemah, atau hasilnya tidak menjawab pertanyaan klien.</p>
+
+<h2>Rumus dasar yang berlaku untuk semua konfigurasi</h2>
+<p>Alat mengukur arus <em>I</em> yang dialirkan dan beda potensial <em>ΔV</em> antara M dan N. Tahanan jenis semu dihitung dengan:</p>
+<div class="box"><p><strong>ρa = K × ΔV / I</strong>, dengan ρa dalam ohm-meter (Ωm), ΔV dan I dalam satuan yang sama (mis. mV dan mA), serta <strong>K</strong> = faktor geometri dalam meter.</p></div>
+<p>Faktor geometri K hanya bergantung pada posisi elektroda. Karena itu, setiap konfigurasi punya rumus K sendiri. Kesalahan memakai rumus K, atau tertukar antara AB dan AB/2, adalah salah satu penyebab paling umum hasil survei yang tidak masuk akal.</p>
+
+<h2>Konfigurasi Schlumberger</h2>
+<p>Pada Schlumberger, elektroda M dan N dipasang berdekatan di tengah, sedangkan A dan B dipindah makin jauh ke kedua arah. Jarak MN dibuat kecil dibanding AB; patokan yang umum dipakai adalah MN tidak lebih dari seperlima AB. Faktor geometrinya:</p>
+<div class="box"><p><strong>K = π × [(AB/2)² − (MN/2)²] / MN</strong></p></div>
+<p><strong>Contoh:</strong> AB/2 = 50 m dan MN/2 = 2,5 m, sehingga MN = 5 m. K = π × (2.500 − 6,25) / 5 ≈ 1.567 m. Bila terbaca ΔV = 12,0 mV dan I = 150 mA, maka ρa ≈ 1.567 × 0,08 ≈ 125 Ωm.</p>
+<p><strong>Kelebihan:</strong> hanya dua elektroda arus yang sering dipindah, sehingga sounding 1D jauh lebih cepat. Elektroda potensial yang diam di tengah membuat pengaruh perubahan tanah di dekat M dan N relatif kecil. Inilah alasan Schlumberger menjadi pilihan utama untuk <a href="/artikel/geolistrik-untuk-mencari-air-tanah.html">geolistrik air tanah</a> dan perencanaan sumur bor.</p>
+<p><strong>Yang perlu diperhatikan:</strong> karena MN kecil, ΔV ikut mengecil saat AB makin panjang. Pada titik tertentu MN perlu diperbesar. Saat itu, ukur satu atau dua jarak AB dengan MN lama dan MN baru sekaligus (tumpang tindih), supaya segmen kurva bisa disambung dengan benar. Langkah lapangannya kami bahas di <a href="/artikel/cara-menggunakan-alat-geolistrik.html">cara menggunakan alat geolistrik</a>.</p>
+
+<h2>Konfigurasi Wenner</h2>
+<p>Pada Wenner, keempat elektroda berjarak sama, yaitu <em>a</em>, dengan urutan A–M–N–B. Faktor geometrinya paling sederhana:</p>
+<div class="box"><p><strong>K = 2π × a</strong> (contoh: a = 20 m, K ≈ 125,7 m)</p></div>
+<p><strong>Kelebihan:</strong> karena M dan N relatif dekat dengan A dan B, sinyal yang terbaca kuat. Wenner cocok di lokasi yang banyak gangguan listrik atau tanahnya kering, dan baik untuk membedakan lapisan-lapisan mendatar. Metode empat elektroda Wenner juga lazim dipakai untuk mengukur tahanan jenis tanah dalam perencanaan pentanahan (grounding).</p>
+<p><strong>Kelemahan:</strong> untuk sounding 1D, keempat elektroda harus dipindah setiap kali jarak diperbesar, sehingga kerja lapangan lebih lama dan butuh kabel panjang di kedua sisi. Wenner juga kurang peka terhadap perubahan ke arah samping, misalnya patahan atau tubuh batuan yang tegak.</p>
+
+<h2>Konfigurasi Wenner-Schlumberger untuk survei 2D</h2>
+<p>Pada survei 2D, puluhan elektroda dipasang berjajar dengan jarak antar elektroda <em>a</em>. Susunan Wenner-Schlumberger memakai MN = a dan jarak elektroda arus ke elektroda potensial = n × a, dengan n dinaikkan bertahap untuk menjangkau lebih dalam. Faktor geometrinya K = π × n × (n + 1) × a. Susunan ini merupakan kompromi yang baik: sinyalnya masih cukup kuat, peka terhadap lapisan mendatar maupun perubahan ke samping, dan cakupan datanya di bagian dalam penampang lebih baik daripada Wenner murni. Banyak survei air tanah 2D dan eksplorasi bahan galian memakai susunan ini.</p>
+
+<h2>Konfigurasi dipole-dipole</h2>
+<p>Pada dipole-dipole, pasangan elektroda arus (A–B) dan pasangan elektroda potensial (M–N) masing-masing berjarak <em>a</em>, dan kedua pasangan dipisahkan sejauh n × a. Faktor geometrinya:</p>
+<div class="box"><p><strong>K = π × n × (n + 1) × (n + 2) × a</strong> (contoh: a = 10 m, n = 4, K ≈ 1.885 m)</p></div>
+<p><strong>Kelebihan:</strong> sangat peka terhadap perubahan tahanan jenis ke arah samping. Dipole-dipole baik untuk memetakan struktur tegak atau miring seperti zona patahan, urat mineral, intrusi, batas tubuh batuan, dan rongga di batu gamping. Karena itu susunan ini sering dipakai pada eksplorasi tambang dan kajian karst.</p>
+<p><strong>Kelemahan:</strong> sinyalnya cepat melemah saat n membesar. Pada n yang besar, ΔV bisa tinggal sepersekian milivolt, sehingga data mudah terganggu oleh kontak elektroda yang buruk, arus bocor, atau gangguan listrik. Untuk dipole-dipole, alat dengan arus keluar besar dan penerima yang teliti sangat membantu, dan elektroda perlu ditanam dengan kontak yang baik.</p>
+
+<div class="waBox">
+  <p><strong>Bingung memilih konfigurasi atau alat?</strong> Ceritakan target pekerjaan, kondisi lapangan, dan kedalaman yang dibutuhkan. Kami bantu sarankan susunan elektroda dan paket alat yang sesuai.</p>
+  <a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20konsultasi%20konfigurasi%20dan%20alat%20geolistrik">Konsultasi via WhatsApp</a>
+</div>
+
+<h2>Perbandingan singkat</h2>
+<div class="tbl"><table>
+  <thead><tr><th>Konfigurasi</th><th>Kekuatan sinyal</th><th>Peka terhadap</th><th>Pemakaian umum</th></tr></thead>
+  <tbody>
+    <tr><td>Schlumberger (1D)</td><td>Sedang, mengecil saat AB panjang</td><td>Lapisan mendatar</td><td>Sumur bor, air tanah, susunan lapisan di satu titik</td></tr>
+    <tr><td>Wenner</td><td>Kuat</td><td>Lapisan mendatar</td><td>Lokasi berisik atau kering, tahanan jenis tanah untuk grounding</td></tr>
+    <tr><td>Wenner-Schlumberger (2D)</td><td>Cukup kuat</td><td>Lapisan mendatar dan perubahan ke samping</td><td>Air tanah 2D, pasir dan sirtu, lapisan penutup batuan</td></tr>
+    <tr><td>Dipole-dipole (2D)</td><td>Lemah pada n besar</td><td>Struktur tegak dan perubahan ke samping</td><td>Patahan, urat mineral, rongga karst, batas tubuh batuan</td></tr>
+  </tbody>
+</table></div>
+
+<h2>Bagaimana dengan kedalaman?</h2>
+<p>Kedalaman penetrasi bergantung pada panjang bentangan, konfigurasi, dan sebaran tahanan jenis di bawah permukaan. Sebagai patokan kasar untuk perencanaan, kedalaman efektif Schlumberger berkisar seperlima sampai seperempat panjang AB, sedangkan Wenner sekitar setengah jarak <em>a</em>. Angka ini hanya pendekatan: lapisan yang sangat konduktif, seperti lempung jenuh atau air payau, bisa “menyerap” arus sehingga lapisan di bawahnya sulit terbaca. Karena itu panjang bentangan sebaiknya direncanakan dengan cadangan.</p>
+
+<h2>Memilih konfigurasi sesuai pekerjaan</h2>
+<ul>
+  <li><strong>Menentukan kedalaman sumur bor:</strong> Schlumberger 1D. Bila beberapa calon titik perlu dibandingkan, tambahkan lintasan 2D Wenner-Schlumberger. Urutannya dijelaskan di <a href="/artikel/geolistrik-sebelum-membuat-sumur-bor.html">geolistrik sebelum membuat sumur bor</a>.</li>
+  <li><strong>Pasir, sirtu, dan lapisan penutup andesit:</strong> 2D Wenner-Schlumberger untuk ketebalan dan kemenerusan lapisan; dipole-dipole bila batas tubuh batuan miring atau terpotong patahan. Lihat <a href="/artikel/geolistrik-eksplorasi-tambang-pasir-andesit.html">geolistrik untuk eksplorasi tambang pasir dan andesit</a>.</li>
+  <li><strong>Rongga di batu gamping:</strong> dipole-dipole atau kombinasi dengan Wenner-Schlumberger pada lintasan yang sama, agar rongga tidak salah dibaca sebagai variasi lapisan biasa.</li>
+  <li><strong>Pentanahan (grounding):</strong> Wenner di beberapa jarak <em>a</em> untuk mendapatkan tahanan jenis tanah per kedalaman di area rencana elektroda.</li>
+</ul>
+
+<h2>Kesalahan yang sering terjadi</h2>
+<ul>
+  <li>Memasukkan AB padahal rumus meminta AB/2, atau sebaliknya.</li>
+  <li>Mengganti MN pada Schlumberger tanpa pengukuran tumpang tindih, sehingga kurva tampak “melompat”.</li>
+  <li>Memakai dipole-dipole dengan n besar di tanah sangat kering tanpa memperbaiki kontak elektroda.</li>
+  <li>Menafsirkan sounding 1D di lokasi yang jelas berubah ke samping, misalnya di tepi bukit atau dekat patahan, tanpa data 2D pembanding.</li>
+  <li>Membentangkan kabel sejajar dan dekat dengan jaringan listrik, pagar logam, atau pipa besi.</li>
+</ul>
+
+<h2>Apa artinya bagi pemilihan alat?</h2>
+<p>Konfigurasi dengan sinyal lemah, seperti Schlumberger dengan AB panjang dan dipole-dipole dengan n besar, menuntut alat yang bisa mengalirkan arus cukup dan membaca beda potensial kecil dengan teliti. Alat geolistrik Geotech (resistivity meter) memiliki tegangan keluar maksimum 500 V, arus keluar maksimum 2000 mA, ketelitian 0,1 mV, dan impedansi masukan 10 M-ohm. Aplikasi Android Geotech Resistivity mendukung sounding 1D Schlumberger dan Wenner dengan inversi otomatis maupun manual, penampang ERT 2D, model 3D, dan laporan PDF. Paket 1D mulai Rp40 juta dan paket 2D &amp; 3D mulai Rp85 juta. Spesifikasi lengkap dan brosur ada di halaman <a href="/jual-alat-geolistrik.html">jual alat geolistrik</a>, dan cara membandingkan angka-angka spesifikasi dibahas di <a href="/artikel/cara-memilih-alat-geolistrik.html">cara memilih alat geolistrik</a>.</p>
+<p>Untuk pekerjaan jasa survei 2D, tim kami juga memakai ARES buatan GF Instruments, Republik Ceko. Bila Anda lebih memilih menyerahkan pengukuran kepada kami, lihat <a href="/jasa-geolistrik.html">jasa geolistrik 1D dan 2D</a>.</p>
+
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Konfigurasi apa yang paling cocok untuk mencari air tanah?</summary><p>Untuk menentukan kedalaman sumur di satu titik, sounding 1D konfigurasi Schlumberger paling banyak dipakai karena cepat dan cukup dalam dengan kabel yang tersedia. Bila lapisan pembawa air diduga tidak menerus, penampang 2D Wenner-Schlumberger membantu memilih posisi titik bor.</p></details>
+<details><summary>Apakah hasil Schlumberger dan Wenner di titik yang sama bisa berbeda?</summary><p>Nilai tahanan jenis semu bisa berbeda karena kedua susunan mengukur volume batuan yang tidak sama. Setelah diinversi, model lapisan yang dihasilkan seharusnya mirip bila bawah permukaannya benar-benar berlapis datar. Perbedaan besar justru menjadi tanda ada perubahan ke arah samping.</p></details>
+<details><summary>Kenapa data dipole-dipole sering terlihat berisik?</summary><p>Karena elektroda potensial makin jauh dari elektroda arus, beda potensial yang terbaca cepat mengecil pada faktor n yang besar. Bila arus kecil, tanah kering, atau ada gangguan listrik di sekitar lokasi, nilai yang terbaca mendekati batas ketelitian alat sehingga data menjadi tidak stabil.</p></details>
+<details><summary>Konfigurasi apa yang didukung alat geolistrik Geotech?</summary><p>Untuk sounding 1D, aplikasi Geotech Resistivity mendukung konfigurasi Schlumberger dan Wenner. Paket 2D &amp; 3D dipakai untuk penampang resistivitas sepanjang lintasan (ERT 2D) dan model 3D. Detail konfigurasi untuk pekerjaan Anda bisa ditanyakan saat demonstrasi alat.</p></details>
+
+<h2>Kesimpulan</h2>
+<p>Tidak ada konfigurasi yang terbaik untuk semua pekerjaan. Schlumberger unggul untuk sounding air tanah yang cepat, Wenner untuk sinyal kuat dan pengukuran tanah pentanahan, Wenner-Schlumberger sebagai pilihan aman untuk penampang 2D, dan dipole-dipole untuk struktur tegak dan rongga. Pilih berdasarkan pertanyaan yang harus dijawab survei, lalu pastikan alat yang dipakai sanggup memberi sinyal yang cukup untuk susunan tersebut.</p>
+
+<h2>Bacaan dan halaman terkait</h2>
+<ul class="rel">
+  <li><a href="/jual-alat-geolistrik.html">Jual alat geolistrik Geotech: spesifikasi, harga paket, dan brosur</a></li>
+  <li><a href="/artikel/cara-memilih-alat-geolistrik.html">Cara memilih alat geolistrik</a> · <a href="/artikel/cara-menggunakan-alat-geolistrik.html">Cara menggunakan alat geolistrik</a></li>
+  <li><a href="/artikel/alat-geolistrik-untuk-usaha-jasa-sumur-bor.html">Alat geolistrik untuk usaha jasa sumur bor</a></li>
+  <li><a href="/jasa-geolistrik.html">Jasa geolistrik 1D dan 2D</a> · <a href="/portofolio.html">Portofolio proyek</a></li>
+  <li><a href="/wilayah/tangerang-selatan.html">Layanan di Tangerang Selatan</a> · <a href="/wilayah/jakarta.html">Layanan di Jakarta</a></li>
+</ul>
+
+</article></main>
+
+<section class="band cta"><div class="wrap">
+  <div><h2>Tertarik memiliki alat geolistrik sendiri?</h2><p>Sebutkan kebutuhan Anda (1D atau 2D &amp; 3D) dan lokasi pengiriman, kami balas dengan rincian paket dan harga.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20penawaran%20alat%20geolistrik%20Geotech">WhatsApp 0853-3524-5295</a><a class="btn ghost" href="/jual-alat-geolistrik.html">Lihat paket alat</a></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b>Ahli Geotech Geolistrik Nusantara</b>Jasa geolistrik, sondir, boring SPT, survei LiDAR, dan penjualan alat geolistrik untuk seluruh Indonesia.</div>
+  <div><b>Kontak</b>WhatsApp: <a href="https://wa.me/6285335245295">0853-3524-5295</a><br>Kantor Jakarta (dengan janji temu):<br>City Tower Lantai 12, Jl. M.H. Thamrin, Menteng, Jakarta Pusat<br>Jam kerja: Senin–Sabtu, 08.00–17.00</div>
+  <div><b>Layanan</b><a href="/jasa-geolistrik.html">Jasa geolistrik</a><br><a href="/jasa-sondir.html">Jasa sondir</a><br><a href="/jasa-boring-spt.html">Jasa boring SPT</a><br><a href="/jasa-survey-lidar.html">Jasa LiDAR dan topografi</a><br><a href="/jasa-georadar.html">Jasa georadar</a><br><a href="/jual-alat-geolistrik.html">Jual alat geolistrik</a><br><a href="/portofolio.html">Portofolio</a></div>
+</div>
+</footer>
+</body>
+</html>
