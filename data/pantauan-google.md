@@ -736,3 +736,32 @@ Pengamatan: susunan 3 teratas sama persis dengan kemarin di ke-8 kata kunci. "ju
 | jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), id.linkedin.com, Geoconsol (LinkedIn) |
 
 Pengamatan: susunan 3 teratas sama persis dengan kemarin di ke-8 kata kunci (hari kedua berturut-turut). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 10, tokopedia dimwit sekitar posisi 18 — tidak berubah. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 10; "sumur bor bogor baru" sekitar posisi 18; Geoservices (JobStreet), clip.africa dan Mahakarya Geo Survey sekitar posisi 22–24. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan di 17 besar (profil Google Business jasa angkut/buang puing muncul sekitar posisi 4). "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) sekitar posisi 7 dan 12. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": kiwa.com sekitar posisi 4; halorobotics.com (posisi 14–15) dan ukdn.geo.ugm.ac.id (posisi 17) tetap penyedia Indonesia yang muncul. Pencarian "jasa geolistrik Depok": posisi 1 sebuah profil Google Business (nama usahanya tidak terlihat di hasil), lalu jurnal IPB (eksplorasi air tanah Jakarta), perpusnas, PSE UGM dan detik.com (sumur bor); "sumur bor bogor baru" sekitar posisi 17 — selain profil Google Business, belum ada pesaing jasa geolistrik lokal di Depok. Ini menguatkan pola kemarin: untuk pencarian per kota, profil Google Business sangat berpengaruh.
+
+## 2026-12-21 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 43 URL (tambahan sejak kemarin: /wilayah/cikarang.html dan artikel geolistrik 1D vs 2D). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang atau ganda.
+- Judul dan meta description: terisi dan unik di ke-43 halaman; canonical sesuai URL masing-masing.
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di halaman website.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED). Cadangan: deploy GitHub Pages #86 (commit 61aa268, halaman Cikarang + artikel 1D vs 2D, 21 Des 09:53 WIB) sukses; #85 dan #84 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus, LinkedIn, dan situs lain yang tidak terkait).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Cikarang": belum muncul.
+- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-26 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo (RM02) |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, journals.unpad.ac.id |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), Geoconsol (LinkedIn), id.linkedin.com |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di 6 dari 8 kata kunci. Perubahan: "harga alat geolistrik" — journals.unpad.ac.id masuk posisi 3, margasetiateknik (ADMT-300ZN) turun ke sekitar posisi 4; "jasa survei LiDAR" — Geoconsol dan id.linkedin.com bertukar posisi 2–3. "jual alat geolistrik": margasetiateknik sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 15, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 11, tokopedia dimwit sekitar posisi 18. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 10; "sumur bor bogor baru" sekitar posisi 18; Geoservices (JobStreet), clip.africa dan Mahakarya Geo Survey sekitar posisi 22–24. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan di 17 besar. "jasa boring SPT": indotrading (jasa bore pile, jasa pengeboran) sekitar posisi 7 dan 12. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": kiwa.com sekitar posisi 4; halorobotics.com (posisi 14–15) dan ukdn.geo.ugm.ac.id (posisi 17). Pencarian "jasa geolistrik Cikarang": didominasi jurnal (potensi air tanah Cikarang: Jurnal Air Indonesia, neliti, ESDM, Trisakti), PSE UGM dan detik.com; direktori cybo.com (mapping service Cikarang) sekitar posisi 13 dan profil Google Business "sumur bor bogor baru" sekitar posisi 14 — belum ada pesaing jasa geolistrik lokal di Cikarang.
