@@ -1,6 +1,9 @@
 # Pantauan Google Harian
 
 Diisi oleh tugas harian pemantauan Google (berjalan di cloud, tanpa Search Console). Maintenance pagi bisa memakai catatan ini untuk memilih topik.
+
+> **KOREKSI 22 Desember 2026:** website SUDAH terindeks di Google. Tangkapan layar pemilik (Google di HP, pencarian `site:ahligeotechgeolistrik.co.id`) menampilkan beranda, halaman Kediri, dan halaman Surabaya; hasil di bawahnya tidak terlihat, jadi jumlah total halaman terindeks belum diketahui. Semua kesimpulan "belum terindeks" di catatan harian sampai 22 Desember 2026 keliru: WebSearch yang dipakai tugas ini bukan Google Indonesia dan tidak memunculkan domain ini. Kolom "Website muncul?" dan urutan kata kunci juga hanya hasil WebSearch, bukan peringkat Google yang sebenarnya.
+
 Catatan: peringkat diambil dari alat WebSearch (bukan Google Indonesia langsung), jadi hanya perkiraan.
 
 ## 2026-11-26
@@ -778,7 +781,7 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di 6 dari 8 kata kunci. Peruba
 **Status indeks:**
 - `site:ahligeotechgeolistrik.co.id`: belum ada hasil dari domain ini (hanya jurnal kampus, LinkedIn, dan situs lain yang tidak terkait).
 - Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Karawang": belum muncul.
-- Kesimpulan: belum ada halaman yang terlihat terindeks (hari ke-27 pemantauan). Tetap disarankan pemilik mengecek Google Search Console (Inspeksi URL) dan meminta pengindeksan beranda dan /jual-alat-geolistrik.html secara manual.
+- Kesimpulan (dikoreksi): SUDAH terindeks menurut tangkapan layar pemilik dari Google; minimal beranda, Kediri, dan Surabaya. WebSearch tidak bisa dipakai untuk menilai status indeks.
 
 **Kata kunci (perkiraan):**
 
