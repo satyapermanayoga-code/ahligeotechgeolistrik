@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<!-- Google tag (Google Ads AW-18608299518) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18608299518"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18608299518');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href^="tel:"]');if(!a)return;
+gtag('event','conversion',{'send_to':'AW-18608299518/Goj4CNKQwMMdEP67kKlF','value':1.0,'currency':'IDR'});},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Survei Pentanahan (Grounding): Mengukur Tahanan Jenis Tanah</title>
+<meta name="description" content="Cara mengukur tahanan jenis tanah untuk desain grounding: metode Wenner, geolistrik 1D dan 2D, rumus tahanan elektroda, contoh hitungan, dan alat yang dipakai.">
+<link rel="canonical" href="https://ahligeotechgeolistrik.co.id/artikel/survei-pentanahan-grounding-geolistrik.html">
+<meta property="og:title" content="Survei Pentanahan (Grounding): Mengukur Tahanan Jenis Tanah">
+<meta property="og:description" content="Mengapa desain grounding perlu data tahanan jenis tanah, cara mengukurnya dengan metode Wenner dan geolistrik, serta cara memakai hasilnya untuk menentukan elektroda.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ahligeotechgeolistrik.co.id/artikel/survei-pentanahan-grounding-geolistrik.html">
+<meta property="og:image" content="https://ahligeotechgeolistrik.co.id/assets/foto/model-3d-grounding.jpg">
+<meta property="og:locale" content="id_ID">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/halaman.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Survei Pentanahan (Grounding): Mengukur Tahanan Jenis Tanah", "description": "Panduan survei tahanan jenis tanah untuk desain pentanahan (grounding): metode Wenner, geolistrik 1D dan 2D, rumus tahanan elektroda batang, contoh hitungan, faktor musim, dan alat yang dipakai.", "image": "https://ahligeotechgeolistrik.co.id/assets/foto/model-3d-grounding.jpg", "inLanguage": "id-ID", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://ahligeotechgeolistrik.co.id/artikel/survei-pentanahan-grounding-geolistrik.html", "author": {"@type": "Organization", "name": "Ahli Geotech Geolistrik Nusantara", "url": "https://ahligeotechgeolistrik.co.id/"}, "publisher": {"@type": "Organization", "name": "Ahli Geotech Geolistrik Nusantara", "url": "https://ahligeotechgeolistrik.co.id/", "logo": {"@type": "ImageObject", "url": "https://ahligeotechgeolistrik.co.id/assets/logo/logo-mark.svg"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ahligeotechgeolistrik.co.id/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://ahligeotechgeolistrik.co.id/#artikel"}, {"@type": "ListItem", "position": 3, "name": "Survei pentanahan (grounding)", "item": "https://ahligeotechgeolistrik.co.id/artikel/survei-pentanahan-grounding-geolistrik.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa beda survei tahanan jenis tanah dengan pengukuran tahanan pentanahan?", "acceptedAnswer": {"@type": "Answer", "text": "Survei tahanan jenis tanah dilakukan sebelum desain untuk mengetahui sifat tanah per kedalaman, dengan satuan ohm-meter. Pengukuran tahanan pentanahan dilakukan setelah elektroda terpasang untuk memeriksa apakah sistem sudah memenuhi target, dengan satuan ohm. Keduanya saling melengkapi, bukan saling menggantikan."}}, {"@type": "Question", "name": "Berapa titik pengukuran yang dibutuhkan?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk satu menara atau gardu kecil, satu sampai dua sounding di area pondasi biasanya cukup, diukur dalam dua arah yang saling tegak lurus. Untuk area yang luas seperti gardu induk, pabrik, atau jalur transmisi, dibutuhkan beberapa titik atau lintasan 2D agar perubahan tanah dari satu bagian ke bagian lain terlihat."}}, {"@type": "Question", "name": "Kapan waktu terbaik mengukur tahanan jenis tanah?", "acceptedAnswer": {"@type": "Answer", "text": "Pengukuran bisa dilakukan kapan saja, tetapi hasil musim hujan cenderung lebih rendah daripada kondisi terburuk di musim kemarau. Bila pengukuran dilakukan di musim hujan, perancang biasanya memberi faktor koreksi musim atau memilih elektroda yang mencapai lapisan yang kadar airnya stabil."}}, {"@type": "Question", "name": "Apakah alat geolistrik biasa bisa dipakai untuk survei grounding?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa. Resistivity meter untuk geolistrik dipakai dengan konfigurasi Wenner atau Schlumberger, dan hasilnya diolah menjadi model lapisan. Yang penting, alat mampu mengalirkan arus yang cukup di tanah kering yang tahanan jenisnya tinggi dan pembacaannya teliti."}}]}
+</script>
+</head>
+<body>
+<nav aria-label="Menu utama"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/logo/logo-mark.svg" width="28" height="28" alt="">Ahli Geotech Geolistrik Nusantara</a>
+  <span class="links">
+    <a class="l" href="/#layanan">Layanan</a>
+    <a class="l" href="/jual-alat-geolistrik.html">Jual Alat</a>
+    <a class="l" href="/portofolio.html">Portofolio</a>
+    <a class="l" href="/#wilayah">Wilayah</a>
+    <a class="l" href="/#artikel">Artikel</a>
+    <a class="l" href="/#faq">FAQ</a>
+  </span>
+  <a class="btn wa" href="https://wa.me/6285335245295">WhatsApp</a>
+</div></nav>
+
+<header class="band head"><div class="wrap body">
+  <div class="crumb"><a href="/">Beranda</a> / <a href="/#artikel">Artikel</a></div>
+  <h1>Survei Pentanahan (Grounding): Mengukur Tahanan Jenis Tanah Sebelum Desain</h1>
+  <p>Sistem pentanahan yang baik dimulai dari data tanah, bukan dari menambah batang elektroda sampai angkanya turun. Artikel ini menjelaskan apa yang diukur, bagaimana caranya, dan bagaimana hasilnya dipakai oleh perancang.</p>
+  <p class="meta">Diterbitkan 23 Desember 2026 · Kurang lebih 7 menit baca</p>
+</div></header>
+
+<main class="band"><article class="body">
+
+<p>Pentanahan (grounding) mengalirkan arus gangguan dan arus petir ke dalam tanah dengan aman. Kinerjanya diukur dengan <strong>tahanan pentanahan</strong> dalam ohm: makin kecil, makin mudah arus menyebar ke tanah. Nilai itu sangat ditentukan oleh satu sifat tanah, yaitu <strong>tahanan jenis</strong> (resistivitas) dalam ohm-meter. Tanah lempung basah bisa bernilai beberapa ohm-meter, sedangkan pasir kering, kerikil, atau batuan beku bisa ratusan sampai ribuan ohm-meter.</p>
+
+<p>Masalahnya, tahanan jenis tanah jarang sama dari permukaan sampai ke dalam. Lapisan atas bisa kering dan tinggi nilainya, sedangkan beberapa meter di bawahnya ada lapisan lempung jenuh air yang jauh lebih rendah. Tanpa data per kedalaman, perancang hanya bisa menebak panjang elektroda dan jumlahnya. Di sinilah <a href="/jasa-geolistrik.html">survei geolistrik</a> berperan.</p>
+
+<h2>Dua pengukuran yang sering tertukar</h2>
+<p><strong>Survei tahanan jenis tanah</strong> dilakukan sebelum desain. Hasilnya berupa nilai ohm-meter per kedalaman yang dipakai untuk menghitung ukuran dan susunan elektroda. <strong>Pengukuran tahanan pentanahan</strong> dilakukan sesudah elektroda terpasang, biasanya dengan earth tester metode jatuh potensial (<em>fall of potential</em>), untuk memastikan sistem memenuhi target. Laporan yang hanya berisi hasil earth tester tidak cukup untuk mendesain sistem baru, dan sebaliknya survei tahanan jenis bukan bukti bahwa sistem yang terpasang sudah memenuhi syarat.</p>
+
+<h2>Metode Wenner empat elektroda</h2>
+<p>Cara paling umum untuk survei tahanan jenis tanah adalah konfigurasi Wenner. Empat elektroda ditanam segaris dengan jarak sama, <em>a</em>. Arus dialirkan lewat dua elektroda luar, beda potensial dibaca di dua elektroda dalam, lalu tahanan terukur <em>R</em> diubah menjadi tahanan jenis semu:</p>
+<p style="text-align:center"><strong>ρ = 2π · a · R</strong></p>
+<p>Contoh: dengan spasi a = 4 m dan bacaan R = 2,5 ohm, tahanan jenis semu ρ = 2 × 3,14 × 4 × 2,5 ≈ 63 ohm-meter. Pengukuran diulang dengan spasi makin lebar, misalnya 1, 2, 4, 8, 16, dan 32 m. Makin lebar spasinya, makin dalam tanah yang ikut terbaca. Sebagai aturan praktis, nilai pada spasi <em>a</em> mewakili tanah sampai kedalaman yang kira-kira sebanding dengan <em>a</em>, tetapi model lapisan yang sebenarnya baru diperoleh setelah data diinversi.</p>
+<p>Pengukuran sebaiknya dilakukan dalam dua arah yang saling tegak lurus di sekitar lokasi pondasi atau gardu. Bila hasil dua arah sangat berbeda, tanahnya tidak seragam ke samping dan perlu titik tambahan. Untuk jangkauan lebih dalam dengan kabel yang lebih sedikit, konfigurasi Schlumberger dapat dipakai; perbandingan keduanya ada di <a href="/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html">konfigurasi Schlumberger, Wenner, dan dipole-dipole</a>.</p>
+
+<h2>Dari data lapangan ke model tanah</h2>
+<p>Kurva tahanan jenis semu terhadap spasi diinversi menjadi model berlapis, paling sering model dua lapis: lapisan atas dengan tebal dan tahanan jenis tertentu di atas lapisan bawah yang menerus. Model inilah yang dimasukkan ke perhitungan atau perangkat lunak desain pentanahan. Untuk satu menara atau gardu distribusi, model dari satu atau dua titik biasanya memadai. Untuk area luas seperti gardu induk, kawasan pabrik, ladang panel surya, atau jalur transmisi, perubahan tanah dari satu bagian ke bagian lain perlu dipetakan.</p>
+<p>Di area luas, <strong>geolistrik 2D</strong> sepanjang lintasan memberi penampang tahanan jenis, dan beberapa lintasan dapat digabung menjadi model 3D untuk membagi lahan menjadi zona yang lebih atau kurang layak untuk elektroda. Perbedaan pendekatannya dibahas di <a href="/artikel/geolistrik-1d-vs-2d.html">geolistrik 1D vs 2D</a>.</p>
+<figure class="foto"><img src="/assets/foto/model-3d-grounding.jpg" width="1200" height="578" loading="lazy" alt="Model 3D resistivitas untuk kajian pentanahan (grounding)"><figcaption>Contoh hasil: model 3D resistivitas untuk zonasi kelayakan pentanahan, Kec. Paciran, Kab. Lamongan · Oktober 2026</figcaption></figure>
+
+<h2>Memakai hasilnya: contoh hitungan elektroda batang</h2>
+<p>Untuk satu elektroda batang tegak di tanah seragam, perkiraan tahanan pentanahannya sering dihitung dengan rumus Dwight:</p>
+<p style="text-align:center"><strong>R ≈ ρ / (2π · L) × [ ln(8L / d) − 1 ]</strong></p>
+<p>dengan L panjang batang dan d diameternya. Misalkan batang 3 m berdiameter 16 mm ditanam di tanah 100 ohm-meter: 8L/d = 1.500, ln(1.500) ≈ 7,31, sehingga R ≈ 100 / 18,85 × 6,31 ≈ 33 ohm. Bila tanahnya hanya 20 ohm-meter, batang yang sama menghasilkan sekitar 7 ohm. Contoh ini menunjukkan bahwa <strong>tahanan jenis tanah jauh lebih menentukan daripada ukuran batang</strong>.</p>
+<p>Dari model lapisan, perancang dapat memilih strategi yang paling hemat:</p>
+<ul>
+  <li><strong>Elektroda dalam.</strong> Bila ada lapisan bertahanan jenis rendah di kedalaman tertentu, batang disambung atau dibor sampai menembus lapisan itu. Sering ini lebih murah daripada memasang banyak batang pendek.</li>
+  <li><strong>Elektroda paralel atau grid.</strong> Bila lapisan bawah justru lebih resistif (misalnya batuan), elektroda disebar mendatar dengan jarak antarbatang yang cukup, karena batang yang terlalu rapat saling memengaruhi.</li>
+  <li><strong>Perbaikan tanah di sekitar elektroda.</strong> Bahan peningkat konduktivitas dapat membantu di tanah berbatu, tetapi pengaruhnya terbatas pada tanah di sekitar elektroda; tahanan jenis tanah di sekitarnya tetap menentukan hasil akhir.</li>
+</ul>
+<p>Nilai target tahanan pentanahan ditentukan oleh standar yang berlaku, seperti PUIL, dan spesifikasi pemilik atau operator jaringan. Gardu induk dan instalasi peralatan sensitif umumnya meminta nilai lebih rendah daripada instalasi bangunan biasa.</p>
+
+<h2>Faktor musim dan gangguan di lapangan</h2>
+<ul>
+  <li><strong>Musim.</strong> Kadar air tanah lapisan atas berubah antara musim hujan dan kemarau. Pengukuran di musim hujan cenderung memberi nilai lebih rendah daripada kondisi terburuk, sehingga perancang perlu memberi koreksi atau mengandalkan lapisan yang lebih dalam dan stabil.</li>
+  <li><strong>Logam terkubur.</strong> Pipa, pagar logam, tulangan pondasi, dan grid pentanahan yang sudah ada membuat bacaan terlalu rendah. Lintasan diarahkan menjauhi benda tersebut, atau dicek dulu dengan <a href="/jasa-georadar.html">georadar dan pipe locator</a>.</li>
+  <li><strong>Kabel listrik aktif.</strong> Jaringan bertegangan dapat menimbulkan derau. Bacaan diulang dan dirata-rata, dan lintasan tidak dibentangkan sejajar dekat kabel.</li>
+  <li><strong>Kontak elektroda.</strong> Di tanah kering atau berbatu, elektroda perlu ditanam lebih dalam atau disiram agar arus dapat mengalir. Alat dengan tegangan keluar yang cukup tinggi membantu di kondisi ini.</li>
+</ul>
+
+<h2>Contoh pekerjaan pentanahan kami</h2>
+<p>Di <a href="/portofolio.html#dokumentasi">portofolio kami</a> tercantum pengukuran geolistrik untuk kajian pentanahan di Kecamatan Paciran, Kabupaten Lamongan (Oktober 2026), lengkap dengan model 3D resistivitas untuk zonasi dan log resistivitas serta litologi untuk rekomendasi pentanahan. Ada pula dokumentasi geolistrik 2D untuk pentanahan di sejumlah titik tower transmisi. Untuk lokasi di Jawa Timur, lihat juga <a href="/wilayah/lamongan.html">layanan di Lamongan</a>; untuk kawasan industri di barat Jawa, lihat <a href="/wilayah/serang.html">layanan di Serang</a>.</p>
+
+<div class="waBox">
+  <p><strong>Merencanakan pentanahan gardu, menara, atau pabrik?</strong> Kirim lokasi, luas area, dan target tahanan pentanahan dari spesifikasi Anda. Kami bantu menentukan jumlah titik atau lintasan yang perlu diukur.</p>
+  <a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20butuh%20survei%20tahanan%20jenis%20tanah%20untuk%20grounding">Tanya via WhatsApp</a>
+</div>
+
+<h2>Alat yang dipakai</h2>
+<p>Survei tahanan jenis tanah untuk pentanahan memakai resistivity meter yang sama dengan geolistrik air tanah. Kontraktor kelistrikan dan konsultan yang sering menangani gardu, menara, atau panel surya dapat mempertimbangkan alat sendiri. Di halaman <a href="/jual-alat-geolistrik.html">jual alat geolistrik</a> kami tersedia Geotech GT 12.0.01 dan GT 13.0.01 dengan tegangan keluar maksimal 500 V, arus maksimal 2000 mA, ketelitian 0,1 mV, dan impedansi masukan 10 M-ohm. Aplikasi Android Geotech Resistivity mendukung VES 1D konfigurasi Schlumberger dan Wenner, ERT 2D, model 3D, dan laporan PDF. Paket 1D mulai Rp40 juta, paket 2D &amp; 3D mulai Rp85 juta. Panduan memilih spesifikasinya ada di <a href="/artikel/cara-memilih-alat-geolistrik.html">cara memilih alat geolistrik</a>.</p>
+
+<h2>Biaya survei</h2>
+<p>Survei untuk pentanahan dihitung seperti pekerjaan geolistrik lain: geolistrik 1D mulai Rp1–3 juta per titik dan geolistrik 2D mulai Rp2,5–10 juta per lintasan, tergantung jumlah titik, panjang lintasan, akses, dan lokasi. Rinciannya ada di <a href="/artikel/biaya-jasa-geolistrik-per-titik.html">biaya jasa geolistrik per titik</a>.</p>
+
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Apa beda survei tahanan jenis tanah dengan pengukuran tahanan pentanahan?</summary><p>Survei tahanan jenis tanah dilakukan sebelum desain untuk mengetahui sifat tanah per kedalaman, dengan satuan ohm-meter. Pengukuran tahanan pentanahan dilakukan setelah elektroda terpasang untuk memeriksa apakah sistem sudah memenuhi target, dengan satuan ohm. Keduanya saling melengkapi, bukan saling menggantikan.</p></details>
+<details><summary>Berapa titik pengukuran yang dibutuhkan?</summary><p>Untuk satu menara atau gardu kecil, satu sampai dua sounding di area pondasi biasanya cukup, diukur dalam dua arah yang saling tegak lurus. Untuk area yang luas seperti gardu induk, pabrik, atau jalur transmisi, dibutuhkan beberapa titik atau lintasan 2D agar perubahan tanah dari satu bagian ke bagian lain terlihat.</p></details>
+<details><summary>Kapan waktu terbaik mengukur tahanan jenis tanah?</summary><p>Pengukuran bisa dilakukan kapan saja, tetapi hasil musim hujan cenderung lebih rendah daripada kondisi terburuk di musim kemarau. Bila pengukuran dilakukan di musim hujan, perancang biasanya memberi faktor koreksi musim atau memilih elektroda yang mencapai lapisan yang kadar airnya stabil.</p></details>
+<details><summary>Apakah alat geolistrik biasa bisa dipakai untuk survei grounding?</summary><p>Bisa. Resistivity meter untuk geolistrik dipakai dengan konfigurasi Wenner atau Schlumberger, dan hasilnya diolah menjadi model lapisan. Yang penting, alat mampu mengalirkan arus yang cukup di tanah kering yang tahanan jenisnya tinggi dan pembacaannya teliti.</p></details>
+
+<h2>Bacaan dan halaman terkait</h2>
+<ul class="rel">
+  <li><a href="/jasa-geolistrik.html">Jasa geolistrik 1D dan 2D</a> · <a href="/jasa-georadar.html">Jasa georadar dan pipe locator</a></li>
+  <li><a href="/jual-alat-geolistrik.html">Jual alat geolistrik Geotech: paket 1D dan 2D &amp; 3D</a></li>
+  <li><a href="/artikel/konfigurasi-schlumberger-wenner-dipole-dipole.html">Konfigurasi Schlumberger, Wenner, dan dipole-dipole</a> · <a href="/artikel/cara-menggunakan-alat-geolistrik.html">Cara menggunakan alat geolistrik</a></li>
+  <li><a href="/wilayah/lamongan.html">Layanan di Lamongan</a> · <a href="/wilayah/serang.html">Layanan di Serang</a> · <a href="/portofolio.html">Portofolio proyek</a></li>
+</ul>
+
+</article></main>
+
+<section class="band cta"><div class="wrap">
+  <div><h2>Butuh data tahanan jenis tanah untuk grounding?</h2><p>Konsultasikan jumlah titik dan metode pengukuran untuk gardu, menara, pabrik, atau jalur transmisi Anda.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20tanya%20survei%20pentanahan%20(grounding)">WhatsApp 0853-3524-5295</a><a class="btn ghost" href="/jasa-geolistrik.html">Jasa geolistrik</a></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b>Ahli Geotech Geolistrik Nusantara</b>Jasa geolistrik, sondir, boring SPT, survei LiDAR, dan penjualan alat geolistrik untuk seluruh Indonesia.</div>
+  <div><b>Kontak</b>WhatsApp: <a href="https://wa.me/6285335245295">0853-3524-5295</a><br>Kantor Jakarta (dengan janji temu):<br>City Tower Lantai 12, Jl. M.H. Thamrin, Menteng, Jakarta Pusat<br>Jam kerja: Senin–Sabtu, 08.00–17.00</div>
+  <div><b>Layanan</b><a href="/jasa-geolistrik.html">Jasa geolistrik</a><br><a href="/jasa-sondir.html">Jasa sondir</a><br><a href="/jasa-boring-spt.html">Jasa boring SPT</a><br><a href="/jasa-survey-lidar.html">Jasa LiDAR dan topografi</a><br><a href="/jasa-georadar.html">Jasa georadar</a><br><a href="/jual-alat-geolistrik.html">Jual alat geolistrik</a><br><a href="/portofolio.html">Portofolio</a></div>
+</div>
+</footer>
+</body>
+</html>
