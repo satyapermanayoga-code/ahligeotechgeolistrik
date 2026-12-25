@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<!-- Google tag (Google Ads AW-18608299518) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18608299518"></script>
+<script>
+window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('js',new Date());gtag('config','AW-18608299518');
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href^="tel:"]');if(!a)return;
+gtag('event','conversion',{'send_to':'AW-18608299518/Goj4CNKQwMMdEP67kKlF','value':1.0,'currency':'IDR'});},true);
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Kerja Georadar (GPR): Prinsip, Kedalaman, dan Hasilnya</title>
+<meta name="description" content="Cara kerja georadar (GPR): permitivitas, rumus kedalaman, arti hiperbola di radargram, frekuensi antena, batasan, dan bedanya dengan pipe locator.">
+<link rel="canonical" href="https://ahligeotechgeolistrik.co.id/artikel/cara-kerja-georadar-gpr.html">
+<meta property="og:title" content="Cara Kerja Georadar (GPR): Prinsip, Kedalaman, dan Hasilnya">
+<meta property="og:description" content="Bagaimana georadar melihat pipa, kabel, dan rongga di bawah tanah, cara menghitung kedalaman dari radargram, dan kapan hasilnya perlu dicek dengan galian uji.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://ahligeotechgeolistrik.co.id/artikel/cara-kerja-georadar-gpr.html">
+<meta property="og:locale" content="id_ID">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/halaman.css">
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "Cara Kerja Georadar (GPR): Prinsip, Kedalaman, dan Hasilnya", "description": "Penjelasan cara kerja georadar (ground penetrating radar): gelombang elektromagnetik, permitivitas, rumus kedalaman, hiperbola pada radargram, pilihan frekuensi antena, batasan, dan perbedaannya dengan pipe locator.", "inLanguage": "id-ID", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "mainEntityOfPage": "https://ahligeotechgeolistrik.co.id/artikel/cara-kerja-georadar-gpr.html", "author": {"@type": "Organization", "name": "Ahli Geotech Geolistrik Nusantara", "url": "https://ahligeotechgeolistrik.co.id/"}, "publisher": {"@type": "Organization", "name": "Ahli Geotech Geolistrik Nusantara", "url": "https://ahligeotechgeolistrik.co.id/", "logo": {"@type": "ImageObject", "url": "https://ahligeotechgeolistrik.co.id/assets/logo/logo-mark.svg"}}}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://ahligeotechgeolistrik.co.id/"}, {"@type": "ListItem", "position": 2, "name": "Artikel", "item": "https://ahligeotechgeolistrik.co.id/#artikel"}, {"@type": "ListItem", "position": 3, "name": "Cara kerja georadar (GPR)", "item": "https://ahligeotechgeolistrik.co.id/artikel/cara-kerja-georadar-gpr.html"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Seberapa dalam georadar bisa mendeteksi pipa?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak ada satu angka yang berlaku umum. Dengan antena frekuensi menengah, pipa di tanah berpasir kering dapat terlihat sampai beberapa meter, sedangkan di lempung basah atau tanah bergaram jangkauannya bisa kurang dari satu meter. Ukuran pipa juga berpengaruh: pipa besar lebih mudah terlihat daripada pipa kecil di kedalaman yang sama."}}, {"@type": "Question", "name": "Apakah georadar bisa membedakan pipa air, pipa gas, dan kabel?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak secara langsung. Georadar menunjukkan posisi dan perkiraan kedalaman benda yang memantulkan gelombang. Jenis utilitasnya disimpulkan dari gambar utilitas, posisi katup, meteran, atau bak kontrol di permukaan, dan dari pipe locator yang dapat menelusuri pipa logam dan kabel secara khusus."}}, {"@type": "Question", "name": "Mengapa hasil georadar perlu dicek dengan galian uji?", "acceptedAnswer": {"@type": "Answer", "text": "Kedalaman dihitung dari waktu tempuh gelombang dan kecepatan gelombang yang diperkirakan. Bila kadar air tanah berbeda dari anggapan, kedalaman bisa meleset puluhan sentimeter. Galian uji kecil di titik yang sudah ditandai memastikan posisi sebelum alat berat bekerja."}}, {"@type": "Question", "name": "Apa beda georadar dengan geolistrik?", "acceptedAnswer": {"@type": "Answer", "text": "Georadar memakai gelombang elektromagnetik berfrekuensi tinggi dan cocok untuk target dangkal yang detail, seperti pipa, kabel, dan rongga dekat permukaan. Geolistrik mengalirkan arus listrik ke tanah untuk mengukur tahanan jenis dan menjangkau jauh lebih dalam, sehingga dipakai untuk air tanah, lapisan batuan, eksplorasi tambang, dan pentanahan."}}]}
+</script>
+</head>
+<body>
+<nav aria-label="Menu utama"><div class="wrap">
+  <a class="logo" href="/"><img src="/assets/logo/logo-mark.svg" width="28" height="28" alt="">Ahli Geotech Geolistrik Nusantara</a>
+  <span class="links">
+    <a class="l" href="/#layanan">Layanan</a>
+    <a class="l" href="/jual-alat-geolistrik.html">Jual Alat</a>
+    <a class="l" href="/portofolio.html">Portofolio</a>
+    <a class="l" href="/#wilayah">Wilayah</a>
+    <a class="l" href="/#artikel">Artikel</a>
+    <a class="l" href="/#faq">FAQ</a>
+  </span>
+  <a class="btn wa" href="https://wa.me/6285335245295">WhatsApp</a>
+</div></nav>
+
+
+<header class="band head"><div class="wrap body">
+  <div class="crumb"><a href="/">Beranda</a> / <a href="/#artikel">Artikel</a></div>
+  <h1>Cara Kerja Georadar (GPR): Prinsip, Kedalaman, dan Cara Membaca Hasilnya</h1>
+  <p>Georadar dipakai untuk melihat pipa, kabel, rongga, dan batas lapisan di bawah permukaan tanpa menggali. Artikel ini menjelaskan apa yang sebenarnya diukur alat ini, bagaimana kedalaman dihitung, dan mengapa hasilnya di satu lokasi bisa jauh lebih baik daripada di lokasi lain.</p>
+  <p class="meta">Diterbitkan 25 Desember 2026 · Kurang lebih 7 menit baca</p>
+</div></header>
+
+<main class="band"><article class="body">
+
+<p>Georadar atau <em>ground penetrating radar</em> (GPR) bekerja dengan prinsip yang mirip dengan radar cuaca atau sonar kapal: alat mengirim gelombang, gelombang itu memantul dari sesuatu, lalu alat mencatat kapan pantulan kembali. Bedanya, gelombang georadar diarahkan ke dalam tanah, beton, atau aspal, dan jarak yang dibaca hanya beberapa sentimeter sampai beberapa meter. Karena tidak perlu menggali, georadar menjadi alat utama untuk memeriksa utilitas sebelum galian, pengeboran, sondir, atau pemancangan, dan juga dipakai untuk mencari rongga dan memetakan lapisan dangkal.</p>
+
+<h2>Apa yang dipancarkan dan apa yang dipantulkan</h2>
+<p>Antena georadar memancarkan pulsa gelombang elektromagnetik yang sangat singkat. Saat merambat ke bawah, sebagian energi gelombang dipantulkan setiap kali melewati batas antara dua material yang sifat listriknya berbeda. Sifat yang paling menentukan adalah <strong>permitivitas dielektrik relatif</strong> (ε<sub>r</sub>), yaitu ukuran seberapa besar material "menahan" medan listrik. Makin besar beda permitivitas di suatu batas, makin kuat pantulannya.</p>
+<p>Air memiliki permitivitas sangat tinggi (sekitar 80), sedangkan udara bernilai 1. Itu sebabnya kandungan air dalam tanah sangat memengaruhi hasil georadar, dan mengapa rongga berisi udara atau pipa berisi air biasanya memberi pantulan yang jelas. Logam memantulkan hampir seluruh energi, sehingga pipa baja dan kabel berselubung logam tampak sangat terang di rekaman.</p>
+
+<div class="tbl"><table>
+<thead><tr><th>Material</th><th>Permitivitas relatif (perkiraan)</th><th>Kecepatan gelombang (perkiraan)</th></tr></thead>
+<tbody>
+<tr><td>Udara</td><td>1</td><td>0,30 m/ns</td></tr>
+<tr><td>Pasir kering</td><td>3–5</td><td>0,13–0,17 m/ns</td></tr>
+<tr><td>Beton</td><td>5–10</td><td>0,09–0,13 m/ns</td></tr>
+<tr><td>Lempung</td><td>5–40</td><td>0,05–0,13 m/ns</td></tr>
+<tr><td>Pasir jenuh air</td><td>20–30</td><td>0,05–0,07 m/ns</td></tr>
+<tr><td>Air tawar</td><td>sekitar 80</td><td>sekitar 0,03 m/ns</td></tr>
+</tbody>
+</table></div>
+<p>Angka pada tabel adalah kisaran umum dari literatur geofisika. Nilai di lapangan bergantung pada kadar air, kepadatan, dan komposisi material, sehingga kecepatan selalu perlu dikalibrasi di lokasi.</p>
+
+<h2>Dari waktu tempuh ke kedalaman</h2>
+<p>Georadar tidak mengukur kedalaman secara langsung. Yang terekam adalah <strong>waktu tempuh dua arah</strong>, yaitu waktu dari pulsa dipancarkan sampai pantulannya diterima, dalam satuan nanodetik (ns). Untuk mengubahnya menjadi kedalaman diperlukan kecepatan gelombang di material tersebut:</p>
+<p style="text-align:center"><strong>v = c / √ε<sub>r</sub></strong> &nbsp;&nbsp;dan&nbsp;&nbsp; <strong>d = v · t / 2</strong></p>
+<p>dengan <em>c</em> kecepatan cahaya (sekitar 0,3 m/ns), <em>v</em> kecepatan gelombang di tanah, <em>t</em> waktu tempuh dua arah, dan <em>d</em> kedalaman. Angka 2 muncul karena gelombang menempuh jalan turun dan naik.</p>
+<p>Contoh: tanah lempung lembap dengan ε<sub>r</sub> = 9 memberi kecepatan v = 0,3 / 3 = 0,1 m/ns. Pantulan yang tiba pada t = 20 ns berarti berada di kedalaman d = 0,1 × 20 / 2 = 1,0 m. Kalau operator salah menganggap tanahnya kering dengan ε<sub>r</sub> = 4 (v = 0,15 m/ns), kedalaman yang sama akan terbaca 1,5 m. Selisih 50 cm seperti ini cukup untuk membuat ekskavator mengenai pipa, sehingga kalibrasi kecepatan adalah langkah yang tidak boleh dilewatkan.</p>
+
+<h2>Mengapa pipa terlihat seperti lengkungan (hiperbola)</h2>
+<p>Antena georadar memancarkan gelombang dalam bentuk kerucut, bukan garis lurus ke bawah. Akibatnya, pipa sudah "terlihat" sebelum antena tepat berada di atasnya. Saat antena masih jauh, jarak miring ke pipa panjang sehingga pantulannya terekam lebih dalam; saat antena tepat di atas pipa, jaraknya paling pendek. Ketika lintasan memotong pipa, rangkaian pantulan itu membentuk lengkungan terbalik yang disebut <strong>hiperbola</strong>.</p>
+<figure class="foto"><svg viewBox="0 0 640 260" role="img" aria-label="Ilustrasi hiperbola pantulan pipa pada radargram" style="width:100%;height:auto;background:#f6f1ea;border-radius:12px">
+<line x1="40" y1="50" x2="600" y2="50" stroke="#5d5148" stroke-width="2"/>
+<text x="44" y="40" font-size="14" fill="#5d5148">Permukaan tanah, arah lintasan antena →</text>
+<path d="M80 230 Q320 -10 560 230" fill="none" stroke="#c98a2e" stroke-width="4"/>
+<circle cx="320" cy="110" r="10" fill="#2f3b45"/>
+<text x="340" y="96" font-size="14" fill="#2f3b45">Puncak hiperbola = posisi pipa</text>
+<text x="70" y="252" font-size="13" fill="#5d5148">Antena jauh dari pipa: pantulan terekam lebih dalam</text>
+</svg><figcaption>Ilustrasi: lintasan yang memotong pipa menghasilkan hiperbola. Puncaknya menunjukkan posisi dan kedalaman pipa, dan kelengkungannya dipakai untuk menghitung kecepatan gelombang.</figcaption></figure>
+<p>Hiperbola ini justru sangat berguna. <strong>Puncaknya</strong> menunjukkan posisi horizontal dan kedalaman pipa. <strong>Kelengkungannya</strong> bergantung pada kecepatan gelombang di tanah: hiperbola yang lebar menandakan gelombang cepat (tanah kering), sedangkan yang sempit menandakan gelombang lambat (tanah basah). Dengan mencocokkan bentuk hiperbola, operator bisa mengkalibrasi kecepatan langsung dari data tanpa perlu menggali. Agar hiperbola terbentuk rapi, lintasan sebaiknya dibuat tegak lurus terhadap arah pipa yang diperkirakan.</p>
+
+<h2>Memilih frekuensi antena: detail atau kedalaman</h2>
+<p>Antena georadar tersedia dalam berbagai frekuensi, dan pilihannya selalu merupakan kompromi:</p>
+<ul>
+  <li><strong>Frekuensi tinggi</strong> (sekitar 1 GHz ke atas) memberi gambar sangat detail tetapi dangkal. Dipakai untuk memeriksa besi tulangan, ketebalan pelat, dan instalasi di dalam beton.</li>
+  <li><strong>Frekuensi menengah</strong> (beberapa ratus MHz) adalah pilihan umum untuk pemetaan utilitas di bawah jalan dan halaman, dengan jangkauan sekitar satu sampai beberapa meter bila kondisi tanah mendukung.</li>
+  <li><strong>Frekuensi rendah</strong> (di bawah sekitar 200 MHz) menjangkau lebih dalam dengan detail lebih kasar. Dipakai untuk melihat lapisan tanah, batas batuan, dan rongga yang lebih besar.</li>
+</ul>
+
+<h2>Batasan yang perlu dipahami sebelum memesan survei</h2>
+<p>Jangkauan georadar tidak bisa dijanjikan dengan satu angka, karena ditentukan oleh tanah di lokasi. Hal-hal berikut paling sering membatasi hasil:</p>
+<ul>
+  <li><strong>Tanah konduktif.</strong> Lempung basah, tanah bergaram di dekat pantai, dan timbunan yang mengandung terak menyerap energi gelombang dengan cepat. Di tanah seperti ini jangkauan bisa kurang dari satu meter, sedangkan di pasir kering bisa beberapa meter.</li>
+  <li><strong>Ukuran dan kedalaman target.</strong> Pipa kecil yang dalam lebih sulit terlihat daripada pipa besar yang dangkal. Beberapa pipa yang berdempetan bisa tampak sebagai satu pantulan.</li>
+  <li><strong>Permukaan yang menghalangi.</strong> Pelat beton dengan anyaman besi rapat, genangan air, atau permukaan yang sangat kasar menurunkan kualitas data.</li>
+  <li><strong>Jenis material tidak terbaca langsung.</strong> Georadar menunjukkan adanya benda dan kedalamannya, bukan apakah benda itu pipa air atau kabel. Identifikasi dibantu oleh gambar utilitas, posisi meteran atau katup di permukaan, dan pipe locator.</li>
+</ul>
+<p>Karena itu hasil georadar ditulis sebagai posisi dan <em>perkiraan</em> kedalaman. Di titik yang kritis, kepastian tetap didapat dari galian uji kecil (test pit) di lokasi yang sudah ditandai.</p>
+
+<h2>Georadar dan pipe locator: saling melengkapi</h2>
+<p>Pipe locator bekerja dengan prinsip berbeda. Alat ini mendeteksi medan elektromagnetik di sekitar konduktor logam: medan yang sudah ada pada kabel bertegangan (mode pasif), atau sinyal yang sengaja dialirkan oleh pemancar ke pipa logam atau kabel (mode aktif). Pipe locator sangat baik untuk menelusuri satu jalur panjang dan memperkirakan kedalamannya, tetapi tidak melihat pipa PVC atau HDPE kecuali ada kawat pelacak, atau sonde yang bisa dimasukkan ke dalam pipa.</p>
+<p>Georadar sebaliknya dapat melihat pipa logam maupun non-logam, rongga, dan batas lapisan, tetapi tidak bisa membedakan satu kabel dari kabel lain dan terbatas di tanah konduktif. Untuk pemetaan utilitas yang menyeluruh, kedua alat biasanya dipakai bersamaan. Itu pula pendekatan kami di <a href="/jasa-georadar.html">jasa georadar dan pipe locator</a>.</p>
+
+<h2>Alur kerja survei georadar di lapangan</h2>
+<ol>
+  <li><strong>Pengumpulan informasi.</strong> Gambar utilitas lama, posisi katup, meteran, tiang, dan bak kontrol di permukaan membantu memperkirakan arah jalur.</li>
+  <li><strong>Penyusunan lintasan atau grid.</strong> Untuk jalur galian, lintasan dibuat memotong arah pipa yang diperkirakan. Untuk area, pemindaian dilakukan dalam grid dua arah sehingga dapat dibuat irisan kedalaman (<em>depth slice</em>) yang memperlihatkan jalur utilitas dari atas.</li>
+  <li><strong>Kalibrasi kecepatan.</strong> Dari bentuk hiperbola, dari objek yang kedalamannya diketahui, atau dari galian uji.</li>
+  <li><strong>Pemindaian dan penandaan.</strong> Temuan ditandai langsung di permukaan dengan cat atau patok, lengkap dengan perkiraan kedalamannya.</li>
+  <li><strong>Pengolahan dan laporan.</strong> Radargram diolah (penguatan sinyal, penyaringan, koreksi posisi), lalu disusun menjadi peta posisi utilitas dan catatan interpretasi.</li>
+</ol>
+
+<h2>Penggunaan selain utilitas</h2>
+<p>Selain untuk pipa dan kabel, georadar dipakai untuk mendeteksi rongga di batuan gamping, memeriksa lapisan perkerasan jalan, memetakan tebal lapisan tanah penutup, dan mencari objek tertanam. Di <a href="/portofolio.html">portofolio</a> kami tercantum pengecekan rongga (void) di lokasi tambang batu gamping serta georadar 51 km di Morowali yang dikerjakan bersama geolistrik 2D 60 lintasan.</p>
+<p>Untuk target yang lebih dalam dari jangkauan georadar, misalnya lapisan pembawa air untuk sumur bor atau batas batuan dasar di tambang, metode yang tepat adalah geolistrik. Prinsipnya dijelaskan di <a href="/artikel/geolistrik-untuk-mencari-air-tanah.html">geolistrik untuk mencari air tanah</a> dan <a href="/artikel/geolistrik-1d-vs-2d.html">geolistrik 1D vs 2D</a>. Bila hasil georadar dipakai sebagai pemeriksaan sebelum uji tanah, lanjutkan dengan <a href="/jasa-sondir.html">sondir</a> atau <a href="/jasa-boring-spt.html">boring SPT</a> di titik yang sudah dinyatakan aman.</p>
+
+<div class="waBox">
+  <p><strong>Akan menggali atau mengebor di area padat utilitas?</strong> Kirim lokasi, luas area atau panjang jalur, apa yang dicari, dan gambar utilitas bila ada. Penawaran tertulis kami kirim setelah lokasi dan lingkup pekerjaan diketahui.</p>
+  <a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20ingin%20tanya%20survei%20georadar%20(GPR)">Tanya via WhatsApp</a>
+</div>
+
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Seberapa dalam georadar bisa mendeteksi pipa?</summary><p>Tidak ada satu angka yang berlaku umum. Dengan antena frekuensi menengah, pipa di tanah berpasir kering dapat terlihat sampai beberapa meter, sedangkan di lempung basah atau tanah bergaram jangkauannya bisa kurang dari satu meter. Ukuran pipa juga berpengaruh: pipa besar lebih mudah terlihat daripada pipa kecil di kedalaman yang sama.</p></details>
+<details><summary>Apakah georadar bisa membedakan pipa air, pipa gas, dan kabel?</summary><p>Tidak secara langsung. Georadar menunjukkan posisi dan perkiraan kedalaman benda yang memantulkan gelombang. Jenis utilitasnya disimpulkan dari gambar utilitas, posisi katup, meteran, atau bak kontrol di permukaan, dan dari pipe locator yang dapat menelusuri pipa logam dan kabel secara khusus.</p></details>
+<details><summary>Mengapa hasil georadar perlu dicek dengan galian uji?</summary><p>Kedalaman dihitung dari waktu tempuh gelombang dan kecepatan gelombang yang diperkirakan. Bila kadar air tanah berbeda dari anggapan, kedalaman bisa meleset puluhan sentimeter. Galian uji kecil di titik yang sudah ditandai memastikan posisi sebelum alat berat bekerja.</p></details>
+<details><summary>Apa beda georadar dengan geolistrik?</summary><p>Georadar memakai gelombang elektromagnetik berfrekuensi tinggi dan cocok untuk target dangkal yang detail, seperti pipa, kabel, dan rongga dekat permukaan. Geolistrik mengalirkan arus listrik ke tanah untuk mengukur tahanan jenis dan menjangkau jauh lebih dalam, sehingga dipakai untuk air tanah, lapisan batuan, eksplorasi tambang, dan pentanahan.</p></details>
+
+<h2>Bacaan dan halaman terkait</h2>
+<ul class="rel">
+  <li><a href="/jasa-georadar.html">Jasa georadar (GPR) dan pipe locator</a></li>
+  <li><a href="/jasa-geolistrik.html">Jasa geolistrik 1D dan 2D</a> · <a href="/jasa-survey-lidar.html">LiDAR dan topografi drone</a></li>
+  <li><a href="/artikel/beda-sondir-dan-boring-spt.html">Beda sondir dan boring SPT</a> · <a href="/artikel/survei-pentanahan-grounding-geolistrik.html">Survei pentanahan (grounding)</a></li>
+  <li><a href="/wilayah/cilegon.html">Layanan di Cilegon</a> · <a href="/wilayah/gresik.html">Layanan di Gresik</a> · <a href="/wilayah/bandung.html">Layanan di Bandung</a></li>
+  <li><a href="/jual-alat-geolistrik.html">Jual alat geolistrik Geotech</a> · <a href="/portofolio.html">Portofolio proyek</a></li>
+</ul>
+
+</article></main>
+
+<section class="band cta"><div class="wrap">
+  <div><h2>Butuh pemetaan utilitas sebelum galian?</h2><p>Konsultasikan luas area, target, dan jadwal pekerjaan. Tim kami melayani survei georadar dan pipe locator di seluruh Indonesia.</p></div>
+  <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn wa" href="https://wa.me/6285335245295?text=Halo%2C%20saya%20butuh%20penawaran%20survei%20georadar">WhatsApp 0853-3524-5295</a><a class="btn ghost" href="/jasa-georadar.html">Jasa georadar</a></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div><b>Ahli Geotech Geolistrik Nusantara</b>Jasa geolistrik, sondir, boring SPT, survei LiDAR, dan penjualan alat geolistrik untuk seluruh Indonesia.</div>
+  <div><b>Kontak</b>WhatsApp: <a href="https://wa.me/6285335245295">0853-3524-5295</a><br>Kantor Jakarta (dengan janji temu):<br>City Tower Lantai 12, Jl. M.H. Thamrin, Menteng, Jakarta Pusat<br>Jam kerja: Senin–Sabtu, 08.00–17.00</div>
+  <div><b>Layanan</b><a href="/jasa-geolistrik.html">Jasa geolistrik</a><br><a href="/jasa-sondir.html">Jasa sondir</a><br><a href="/jasa-boring-spt.html">Jasa boring SPT</a><br><a href="/jasa-survey-lidar.html">Jasa LiDAR dan topografi</a><br><a href="/jasa-georadar.html">Jasa georadar</a><br><a href="/jual-alat-geolistrik.html">Jual alat geolistrik</a><br><a href="/portofolio.html">Portofolio</a></div>
+</div>
+</footer>
+</body>
+</html>
