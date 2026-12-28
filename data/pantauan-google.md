@@ -943,3 +943,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di ke-8 kata kunci. "jual alat
 | jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), Geoconsol (LinkedIn), id.linkedin.com |
 
 Pengamatan: 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; hanya "jasa survei LiDAR" berubah urutan (elsa.brin.go.id naik ke posisi 1). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": margasetiateknik sekitar posisi 4, tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 11, tokopedia dimwit sekitar posisi 18 — tidak berubah. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23 — tidak berubah. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 10; "sumur bor bogor baru" sekitar posisi 16; Geoservices (JobStreet) sekitar posisi 18; clip.africa dan Mahakarya Geo Survey sekitar posisi 22–23. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan (profil Google Business jasa angkut/buang puing sekitar posisi 4). "jasa boring SPT": indotrading (jasa bore pile) sekitar posisi 7; indotrading "jasa pengeboran" muncul lagi sekitar posisi 12; "mitra geo" (muckrack) sekitar posisi 18. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": kiwa.com sekitar posisi 4, LM Instruments sekitar posisi 5, mavdrones.com sekitar posisi 8, halorobotics.com sekitar posisi 14–15, ukdn.geo.ugm.ac.id sekitar posisi 17.
+
+## 2026-12-28 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 53 URL (tambahan sejak kemarin: /wilayah/cirebon.html dan /artikel/perawatan-alat-geolistrik.html). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang atau ganda.
+- Judul dan meta description: terisi dan unik di ke-53 halaman; canonical sesuai URL masing-masing.
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di file website di repo.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED, izin tidak terjawab; curl ke domain diblokir proxy sesi, HTTP 403 — sama seperti 24–27 Des). Cadangan: deploy GitHub Pages #103 (commit d1593b7, halaman Cirebon + artikel perawatan alat, 28 Des 09:52 WIB) sukses; #102 dan #101 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id` via WebSearch: tidak ada hasil dari domain ini (hanya jurnal kampus, LinkedIn, dll.).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Cirebon": belum muncul di WebSearch.
+- Kesimpulan: tetap mengikuti koreksi 22 Des — website SUDAH terindeks menurut tangkapan layar pemilik (minimal beranda, Kediri, Surabaya). WebSearch tidak bisa dipakai untuk menilai status indeks; pastikan via Google Search Console.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo (RM02) |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, journals.unpad.ac.id |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), Geoconsol (LinkedIn), id.linkedin.com |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; hanya "jasa survei LiDAR" bergeser (elsa.brin.go.id naik ke posisi 1). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": margasetiateknik sekitar posisi 4, tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 11, tokopedia dimwit sekitar posisi 18 — tidak berubah. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23 — tidak berubah. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 11; "sumur bor bogor baru" sekitar posisi 17; Geoservices (JobStreet) sekitar posisi 18; clip.africa sekitar posisi 23; Mahakarya Geo Survey tidak muncul hari ini. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan (profil Google Business jasa angkut/buang puing sekitar posisi 4). "jasa boring SPT": indotrading (jasa bore pile) sekitar posisi 7; "mitra geo" (muckrack) sekitar posisi 17. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": kiwa.com sekitar posisi 4, LM Instruments sekitar posisi 5, mavdrones.com sekitar posisi 8, halorobotics.com sekitar posisi 13 dan 15, ukdn.geo.ugm.ac.id sekitar posisi 17. Pencarian "jasa geolistrik Cirebon": didominasi jurnal/riset (UNNES, ISTN, ITS, Walisongo, UIN SGD), berita ESDM/BPS/JPNN, OLX dan direktori Cybo — tidak ada profil Google Business maupun pesaing jasa geolistrik lokal di Cirebon.
