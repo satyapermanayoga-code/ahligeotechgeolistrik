@@ -1001,3 +1001,32 @@ Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; hanya 
 | jasa survei LiDAR | Tidak | elsa.brin.go.id (drone LiDAR), Geoconsol (LinkedIn), id.linkedin.com |
 
 Pengamatan: susunan 3 teratas sama persis dengan kemarin di ke-8 kata kunci. "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": margasetiateknik sekitar posisi 4, tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 11, tokopedia dimwit sekitar posisi 18 — tidak berubah. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 13; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23 — tidak berubah. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 11; "sumur bor bogor baru" sekitar posisi 18; Geoservices (JobStreet) sekitar posisi 19; clip.africa sekitar posisi 23. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan (profil Google Business jasa angkut/buang puing sekitar posisi 4). "jasa boring SPT": indotrading (jasa bore pile) sekitar posisi 7; "mitra geo" (muckrack) sekitar posisi 17. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": kiwa.com sekitar posisi 4, LM Instruments sekitar posisi 5, mavdrones.com sekitar posisi 8, halorobotics.com sekitar posisi 13 dan 15, ukdn.geo.ugm.ac.id sekitar posisi 17. Pencarian "jasa geolistrik Sukabumi": didominasi jurnal/riset (UPI, Unpad, Unisba, Tekmira, Badan Geologi) dan berita (panas bumi Cisolok, Kompas); hanya profil Google Business "sumur bor bogor baru" sekitar posisi 18 — tidak ada pesaing jasa geolistrik lokal Sukabumi.
+
+## 2026-12-30 (pantauan harian)
+
+**Kesehatan website (dicek dari repo):**
+- Sitemap berisi 56 URL (tambahan sejak kemarin: /wilayah/semarang.html dan artikel well logging sumur bor). Semua halaman HTML di repo sudah masuk sitemap (kecuali file verifikasi Google); tidak ada URL sitemap yang filenya hilang atau ganda.
+- Judul dan meta description: terisi dan unik di ke-56 halaman; canonical sesuai URL masing-masing.
+- Link internal, gambar, CSS dan ikon: tidak ada yang rusak. Nama lama "GeoSurvey Nusantara": tidak ditemukan di file website di repo.
+- Tidak ada perbaikan yang perlu dilakukan hari ini.
+- Cek live: gagal lagi (WebFetch PROVENANCE_REQUIRED, izin tidak terjawab — sama seperti 24–29 Des). Cadangan: deploy GitHub Pages #108 (commit c232616, halaman Semarang + artikel well logging, 30 Des 09:52 WIB) sukses; #107 dan #106 juga sukses.
+
+**Status indeks:**
+- `site:ahligeotechgeolistrik.co.id` via WebSearch: tidak ada hasil dari domain ini (hanya jurnal kampus, LinkedIn, dll.).
+- Pencarian nama "Ahli Geotech Geolistrik Nusantara" dan "jasa geolistrik Semarang": belum muncul di WebSearch.
+- Kesimpulan: tetap mengikuti koreksi 22 Des — website SUDAH terindeks menurut tangkapan layar pemilik (minimal beranda, Kediri, Surabaya). WebSearch tidak bisa dipakai untuk menilai status indeks; pastikan via Google Search Console.
+
+**Kata kunci (perkiraan):**
+
+| Kata kunci | Website muncul? | 3 hasil teratas |
+|---|---|---|
+| jual alat geolistrik (prioritas) | Tidak | tokopedia.com (toko dimwit), blog-distributoralatgeofisika.blogspot.com, tokopedia.com/alatgeo (RM02) |
+| harga alat geolistrik | Tidak | its.ac.id (SOP alat geolistrik, PDF), journal.unindra.ac.id, journals.unpad.ac.id |
+| jasa geolistrik | Tidak | pse.ugm.ac.id (jasa survei geofisika air tanah), detik.com (sumur bor), e-journal.unipma.ac.id |
+| jasa geolistrik jakarta | Tidak | detik.com, pse.ugm.ac.id, detik.com |
+| jasa sondir jakarta | Tidak | disway.id (artikel jasa sondir Jakarta), clutch.co, olx.co.id |
+| jasa boring SPT | Tidak | id.scribd.com (prosedur boring & SPT), ejournal2.undip.ac.id, repository.ubb.ac.id |
+| jasa georadar | Tidak | wikipedia (Ground-penetrating radar), wikipedia, geotech.hr (Kroasia) |
+| jasa survei LiDAR | Tidak | Geoconsol (LinkedIn), id.linkedin.com (profil perorangan), elsa.brin.go.id (drone LiDAR) |
+
+Pengamatan: susunan 3 teratas sama dengan kemarin di 7 dari 8 kata kunci; hanya "jasa survei LiDAR" bergeser (Geoconsol dan profil LinkedIn naik, elsa.brin.go.id turun ke posisi 3). "jual alat geolistrik": margasetiateknik (ADMT-300ZN) sekitar posisi 5, indotrading (jual-resistivity-meters) sekitar posisi 6, kumparan (Supersting R8) sekitar posisi 14, indotrading "surveibumipresisi" (SURVE 300RV) sekitar posisi 16, made-in-china.com sekitar posisi 18 — tidak berubah. "harga alat geolistrik": margasetiateknik sekitar posisi 4, tokopedia.com/alatgeo sekitar posisi 6, pse.ugm.ac.id sekitar posisi 11, tokopedia dimwit sekitar posisi 18 — tidak berubah. "jasa geolistrik": disway.id sekitar posisi 4; profil Google Business "sumur bor bogor baru" sekitar posisi 12; clip.africa (Geochem Survey) sekitar posisi 18; pojoksatu.id sekitar posisi 23. "jasa geolistrik jakarta": indotrading "surveibumipresisi" sekitar posisi 11; "sumur bor bogor baru" sekitar posisi 16; Geoservices (JobStreet) sekitar posisi 19; clip.africa sekitar posisi 23. "jasa sondir jakarta": selain disway.id, tetap tidak ada penyedia jasa sondir sungguhan (profil Google Business jasa angkut/buang puing sekitar posisi 4). "jasa boring SPT": indotrading (jasa bore pile) sekitar posisi 7; indotrading "jasa pengeboran" sekitar posisi 12; "mitra geo" (muckrack) sekitar posisi 18. "jasa georadar": Leica Geosystems (id-id) sekitar posisi 5; indotrading (jual georadar, Medan) dan testingindonesia.co.id sekitar posisi 11–12. "jasa survei LiDAR": LM Instruments sekitar posisi 4, kiwa.com sekitar posisi 5, mavdrones.com sekitar posisi 7, halorobotics.com sekitar posisi 11 dan 15, ukdn.geo.ugm.ac.id sekitar posisi 17. Pencarian "jasa geolistrik Semarang": seluruhnya jurnal/riset (Undip, Unnes, Polines, Litbang Jateng, ITS, Walisongo) — tidak ada profil Google Business maupun pesaing jasa geolistrik lokal di Semarang.
